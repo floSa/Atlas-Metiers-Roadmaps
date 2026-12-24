@@ -30,7 +30,7 @@ Niveau attendu : **autonomie**. L'architecte sait faire et refaire le calcul ; l
 
 Sur un système réel, mesurer les jetons et la durée de cent demandes. En tirer le coût mensuel pour trois volumes (× 1, × 10, × 100) et deux hébergements. Puis lancer 1, 5, 10 et 20 demandes à la fois.
 
-Terrain possible : [Data-Analyst-Agent](https://github.com/floSa/Data-Analyst-Agent), prévu pour 10 à 20 personnes.
+Terrain possible : [Data-Analyst-Agent](https://github.com/floSa/Data-Analyst-Agent), prévu pour 10 à 20 personnes et déjà mesuré de 1 à 16 (`docs/historique/concurrence.md`) : refaire l'essai sur sa propre machine, et ajouter le coût, qui manque.
 
 **C'est réussi si** la feuille recalcule tout quand on change un prix ; si la prévision tombe à moins de 20 % près de cent nouvelles demandes mesurées ; et si le rapport dit à partir de combien de demandes simultanées l'exigence de délai n'est plus tenue, et ce que voit alors l'utilisateur.
 
