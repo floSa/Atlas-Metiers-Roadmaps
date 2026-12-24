@@ -83,6 +83,18 @@ ANTIROBOT = re.compile(
     r"are you a robot|captcha|incapsula|access denied|attention required",
     re.I,
 )
+# Une vraie page peut contenir le mot << captcha >> dans son code (Wikipedia, tidyverse,
+# Kaggle). Un interstitiel l'annonce dans son titre, ou ne contient presque rien d'autre.
+TITRE = re.compile(r"<title[^>]*>(.*?)</title>", re.I | re.S)
+
+
+def est_interstitiel(corps: str) -> bool:
+    titre = TITRE.search(corps)
+    texte = re.sub(r"<(script|style)\b.*?</\1>|<[^>]+>", " ", corps, flags=re.I | re.S)
+    return bool(ANTIROBOT.search(titre.group(1) if titre else "")) or (
+        len(texte.split()) < 150 and bool(ANTIROBOT.search(corps))
+    )
+
 
 # Un lien markdown ordinaire : [titre](url). On ignore les wikilinks, qui sont
 # internes par construction.
@@ -282,7 +294,7 @@ def verifier(url: str) -> dict:
                 # Un 200 sur HEAD ne dit rien du contenu : on ne peut pas
                 # detecter un interstitiel. On repasse en GET pour le savoir.
                 continue
-            if ANTIROBOT.search(corps):
+            if est_interstitiel(corps):
                 return {
                     **resultat,
                     "statut": "bloque",
