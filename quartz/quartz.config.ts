@@ -12,6 +12,20 @@ import * as Plugin from "./quartz/plugins"
  * l'Action GitHub renseigne depuis l'URL reelle des Pages. Le defaut ne sert
  * qu'a l'apercu local.
  */
+const baseUrl = process.env.QUARTZ_BASE_URL ?? "localhost:8080"
+
+/**
+ * Les cases des schemas pointent vers "/parcours/..." : juste quand le site est a
+ * la racine d'un domaine, 404 quand GitHub Pages le sert sous /<depot>/. On met le
+ * sous-chemin devant chaque cible au moment de construire ; le Markdown ne change pas.
+ */
+const sousChemin = new URL(`https://${baseUrl}`).pathname.replace(/\/$/, "")
+const LiensDesSchemas = () => ({
+  name: "LiensDesSchemas",
+  textTransform: (_ctx: unknown, src: string) =>
+    src.replace(/^(\s*click \w+ ")\//gm, `$1${sousChemin}/`),
+})
+
 const config: QuartzConfig = {
   configuration: {
     pageTitle: "Atlas Métiers Roadmaps",
@@ -20,10 +34,11 @@ const config: QuartzConfig = {
     enablePopovers: true,
     analytics: null,
     locale: "fr-FR",
-    baseUrl: process.env.QUARTZ_BASE_URL ?? "localhost:8080",
+    baseUrl,
     // data/, tools/ et prompts/ ne sont pas dans content/ : rien a exclure de ce
-    // cote. On ecarte les repertoires de travail Obsidian et les brouillons.
-    ignorePatterns: ["private", "templates", ".obsidian", ".trash"],
+    // cote. On ecarte les repertoires de travail Obsidian, les brouillons, et le
+    // registre des notions, qui est un document de redaction.
+    ignorePatterns: ["**/_registre.md", "private", "templates", ".obsidian", ".trash"],
     // Les notes portent leur date en frontmatter. Sans cela, git ou le systeme
     // de fichiers afficheraient la date du dernier passage d'un agent.
     defaultDateType: "created",
@@ -39,7 +54,7 @@ const config: QuartzConfig = {
         lightMode: {
           light: "#fbfaf9",
           lightgray: "#e8e5e1",
-          gray: "#9b968f",
+          gray: "#6f6a63",
           darkgray: "#43403c",
           dark: "#22201e",
           secondary: "#2f5d62",
@@ -50,7 +65,7 @@ const config: QuartzConfig = {
         darkMode: {
           light: "#17181a",
           lightgray: "#2f3134",
-          gray: "#6d6f73",
+          gray: "#96989c",
           darkgray: "#cfd0d2",
           dark: "#eceded",
           secondary: "#8fb3b5",
@@ -63,6 +78,7 @@ const config: QuartzConfig = {
   },
   plugins: {
     transformers: [
+      LiensDesSchemas(),
       Plugin.FrontMatter(),
       Plugin.CreatedModifiedDate({ priority: ["frontmatter", "git", "filesystem"] }),
       Plugin.SyntaxHighlighting({

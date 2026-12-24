@@ -33,8 +33,18 @@ while [ $# -gt 0 ]; do
   shift
 done
 
+# Quartz attend l'adresse sans https:// ; l'Action GitHub la donne avec, et le flux
+# RSS et le plan du site publiaient alors des liens en https://https://.
+if [ -n "${QUARTZ_BASE_URL:-}" ]; then
+  QUARTZ_BASE_URL="${QUARTZ_BASE_URL#*://}"
+  export QUARTZ_BASE_URL="${QUARTZ_BASE_URL%/}"
+fi
+
 lire_version() { sed -n "s/^$1=//p" "$SOCLE/VERSION"; }
 COMMIT="$(lire_version commit)"
+# Le jeu de correctifs fait partie de la version : en ajouter ou en changer un
+# doit repartir d'un clone propre, sinon il ne serait jamais applique.
+CORRECTIFS="$(cat "$SOCLE"/correctifs/*.patch | git hash-object --stdin)"
 DEPOT="$(lire_version depot)"
 [ -n "$COMMIT" ] || { echo "quartz/VERSION : commit absent" >&2; exit 1; }
 
@@ -44,9 +54,10 @@ if [ ! -d "$CLONE/.git" ]; then
   mkdir -p "$(dirname "$CLONE")"
   git clone --quiet "$DEPOT" "$CLONE"
 fi
-if [ "$(git -C "$CLONE" rev-parse HEAD)" != "$COMMIT" ]; then
+if [ "$(git -C "$CLONE" rev-parse HEAD)" != "$COMMIT" ] \
+  || [ "$(cat "$CLONE/.correctifs-appliques" 2>/dev/null)" != "$CORRECTIFS" ]; then
   echo "==> Quartz au commit $COMMIT"
-  git -C "$CLONE" fetch --quiet origin
+  git -C "$CLONE" cat-file -e "$COMMIT" 2>/dev/null || git -C "$CLONE" fetch --quiet origin
   git -C "$CLONE" checkout --quiet --force "$COMMIT"
   git -C "$CLONE" clean -qfd -e node_modules
   rm -f "$CLONE/.correctifs-appliques"
@@ -66,7 +77,7 @@ if [ ! -f "$CLONE/.correctifs-appliques" ]; then
       exit 1
     fi
   done
-  touch "$CLONE/.correctifs-appliques"
+  echo "$CORRECTIFS" > "$CLONE/.correctifs-appliques"
 fi
 
 # --- 3. la configuration --------------------------------------------------

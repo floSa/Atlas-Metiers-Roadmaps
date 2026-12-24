@@ -10,6 +10,11 @@ import * as Component from "./quartz/components"
  * pages. C'est ce qui rend lisible le maillage entre un parcours metier et les
  * notions qu'il appelle -- une notion doit montrer qui la cite.
  */
+
+// Le pied de page est le meme a toutes les profondeurs : un lien relatif n'y serait
+// juste que depuis l'accueil. On part donc de la racine publique du site.
+const racine = new URL(`https://${process.env.QUARTZ_BASE_URL ?? "localhost:8080"}/`).pathname
+
 export const sharedPageComponents: SharedLayout = {
   head: Component.Head(),
   header: [],
@@ -17,7 +22,7 @@ export const sharedPageComponents: SharedLayout = {
   footer: Component.Footer({
     links: {
       "Les roadmaps d'origine": "https://roadmap.sh",
-      "Le registre des notions": "notions/_registre",
+      "Toutes les notions": `${racine.replace(/\/$/, "")}/notions/`,
     },
   }),
 }
@@ -25,7 +30,7 @@ export const sharedPageComponents: SharedLayout = {
 export const defaultContentPageLayout: PageLayout = {
   beforeBody: [
     Component.ConditionalRender({
-      component: Component.Breadcrumbs(),
+      component: Component.Breadcrumbs({ rootName: "Accueil" }),
       condition: (page) => page.fileData.slug !== "index",
     }),
     Component.ArticleTitle(),
@@ -35,7 +40,8 @@ export const defaultContentPageLayout: PageLayout = {
   left: [
     // Le graphe prend la place du titre de site : il sert de reperage permanent,
     // et le liberer de la colonne de droite rend sa largeur au contenu.
-    Component.Graph(),
+    // Au telephone il occuperait un tiers de l'ecran avant le titre.
+    Component.DesktopOnly(Component.Graph()),
     Component.MobileOnly(Component.Spacer()),
     Component.Flex({
       components: [
@@ -50,7 +56,7 @@ export const defaultContentPageLayout: PageLayout = {
 }
 
 export const defaultListPageLayout: PageLayout = {
-  beforeBody: [Component.Breadcrumbs(), Component.ArticleTitle()],
+  beforeBody: [Component.Breadcrumbs({ rootName: "Accueil" }), Component.ArticleTitle()],
   left: [
     Component.PageTitle(),
     Component.MobileOnly(Component.Spacer()),
