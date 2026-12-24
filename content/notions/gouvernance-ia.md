@@ -20,6 +20,7 @@ Le cadre réglementaire européen a rendu l'exercice obligatoire pour une partie
 
 - **Le règlement européen sur l'IA classe par usage**, pas par technologie : pratiques interdites, systèmes à haut risque, obligations de transparence, modèles à usage général. La même brique technique peut relever de deux catégories selon ce qu'on en fait.
 - **Pour un système à haut risque**, les obligations sont un système de gestion des risques, une exigence de qualité des données, une documentation technique, une journalisation, une transparence envers l'utilisateur et une supervision humaine effective.
+- **Le calendrier a changé en juillet 2026.** Les règles de transparence s'appliquent depuis le 2 août 2026 ; celles des systèmes à haut risque de l'annexe III sont repoussées au 2 décembre 2027, et au 2 août 2028 pour l'IA intégrée à des produits réglementés. Un article qui annonce août 2026 pour le haut risque est périmé.
 - **Le NIST AI Risk Management Framework** donne un vocabulaire commun — cartographier, mesurer, gérer, gouverner — et sert surtout à faire remonter les constats dans un registre de risques déjà existant.
 - **ISO/IEC 42001** fournit l'ossature d'un système de management de l'IA, pour les organisations qui ont déjà une culture de certification.
 - **L'inventaire est le prérequis de tout.** Une organisation qui ne sait pas lister ses systèmes ne peut ni les classer ni les documenter.
@@ -42,9 +43,10 @@ La gouvernance est ce qui donne une suite aux constats. Le red teaming n'est pas
 ## Pour aller plus loin
 
 - [AI Act — Commission européenne](https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai) — la page officielle du cadre réglementaire.
+- [Calendrier d'application du règlement](https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act) — les dates à jour, sur le site de la Commission.
 - [The EU AI Act Explorer](https://artificialintelligenceact.eu/ai-act-explorer/) — le texte navigable par article et par obligation.
 - [NIST AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework) — le cadre de gestion du risque, utilisable hors contexte américain.
-- [ISO 42001: what it is & why it matters](https://www.itgovernance.co.uk/iso-42001) — l'ossature de management, pour les organisations certifiées.
+- [ISO 42001: what it is & why it matters](https://grcsolutions.io/iso-42001-ai-governance/) — l'ossature de management, pour les organisations certifiées.
 
 ## Appelée par
 

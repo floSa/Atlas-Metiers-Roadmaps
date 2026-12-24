@@ -18,6 +18,7 @@ La contrepartie est une surface d'attaque nouvelle et partagée. Un serveur d'ou
 
 ## Ce qu'il faut savoir
 
+- **La version en vigueur est celle du 28 juillet 2026.** Le protocole n'a plus de session : chaque requête porte sa version et les capacités du client. Un tutoriel qui commence par `initialize` ou `Mcp-Session-Id` décrit l'ancienne version.
 - **Trois primitives** : les *tools* (des actions que le modèle peut invoquer), les *resources* (des données qu'il peut lire), les *prompts* (des gabarits proposés par le serveur). La distinction outil / ressource porte l'essentiel de la sémantique de sécurité : lire n'est pas agir.
 - **Client et serveur** : l'application hôte embarque un client, qui se connecte à un ou plusieurs serveurs. Un serveur peut être local (lancé sur le poste) ou distant (joignable par le réseau) — les modèles de menace des deux n'ont rien à voir.
 - **La description de l'outil est le prompt.** Le modèle choisit d'après le nom, la description et le schéma d'arguments. Une description vague produit des appels erratiques ; une description précise, des paramètres nommés explicitement et des exemples corrigent plus de comportements qu'un réglage de température.
@@ -46,7 +47,8 @@ La couche de connexion aux outils concentre une part croissante des incidents r�
 ## Pour aller plus loin
 
 - [Build an MCP server — documentation officielle](https://modelcontextprotocol.io/docs/develop/build-server#build-an-mcp-server) — le point de départ pour écrire un serveur.
-- [Authorization Specification — MCP](https://modelcontextprotocol.io/specification/2025-11-25/basic/authorization) — la référence sur l'identité et les jetons, à lire avant toute exposition réseau.
+- [Authorization Specification — MCP](https://modelcontextprotocol.io/specification/latest/basic/authorization) — la référence sur l'identité et les jetons, à lire avant toute exposition réseau.
+- [Journal des changements de la spécification](https://modelcontextprotocol.io/specification/latest/changelog) — ce que la version de juillet 2026 a retiré et ajouté.
 - [Connect to remote MCP servers](https://modelcontextprotocol.io/docs/develop/connect-remote-servers) — le cas distant et ses implications.
 - [GitHub MCP Exploited: Accessing Private Repositories via MCP](https://invariantlabs.ai/blog/mcp-github-vulnerability) — un incident réel sur cette couche, utile pour calibrer le risque.
 
