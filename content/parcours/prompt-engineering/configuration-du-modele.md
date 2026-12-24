@@ -52,6 +52,6 @@ Deux paramètres absents de la roadmap d'origine dominent aujourd'hui la configu
 ## Pour apprendre
 
 - [Prompt Engineering](https://www.kaggle.com/whitepaper-prompt-engineering), Lee Boonstra (Google) — le chapitre sur les paramètres d'échantillonnage est la meilleure explication courte de température, top-K et top-P.
-- [Prompt caching](https://docs.claude.com/en/docs/build-with-claude/prompt-caching) — la documentation de référence sur la contrainte d'ordre et ce qu'elle rapporte.
+- [Prompt caching](https://platform.claude.com/docs/en/build-with-claude/prompt-caching) — la documentation de référence sur la contrainte d'ordre et ce qu'elle rapporte.
 - [How to generate text: decoding methods](https://huggingface.co/blog/how-to-generate) (Hugging Face) — greedy, beam search, top-K et nucleus sampling, avec le code qui les produit.
 - [Defeating Nondeterminism in LLM Inference](https://thinkingmachines.ai/blog/defeating-nondeterminism-in-llm-inference/) — pourquoi le batching casse la reproductibilité, et à quelle condition on la récupère.

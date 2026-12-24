@@ -59,8 +59,8 @@ Le choix entre lot, micro-lot et flux continu se dérive de la fraîcheur exigé
 
 ## Pour apprendre
 
-- [Data Ingestion Patterns](https://docs.aws.amazon.com/whitepapers/latest/aws-cloud-data-ingestion-patterns-practices/data-ingestion-patterns.html) — le catalogue des schémas d'ingestion, neutre malgré le fournisseur.
+- [What is Data Ingestion?](https://aws.amazon.com/what-is/data-ingestion/) — lot, flux et hybride : les trois schémas et ce qu'ils coûtent.
 - [Data pipeline design patterns](https://towardsdatascience.com/data-pipeline-design-patterns-100afa4b93e3/) — les patrons récurrents, dont l'extraction incrémentale et la reprise.
 - [Debezium Documentation](https://debezium.io/documentation/reference/stable/index.html) — la référence sur la capture de changements par le journal de transactions.
-- [What is a Data Pipeline? - IBM](https://www.ibm.com/topics/data-pipeline) — la mise au point de vocabulaire, utile avant une réunion d'architecture.
+- [What is a Data Pipeline? - IBM](https://www.ibm.com/think/topics/data-pipeline) — la mise au point de vocabulaire, utile avant une réunion d'architecture.
 - [Apache Kafka Quickstart](https://kafka.apache.org/quickstart) — pour éprouver en une heure ce que change une entrée en flux continu.

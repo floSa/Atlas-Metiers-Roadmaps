@@ -41,7 +41,7 @@ L'angle est la charge de la preuve. Un chiffre défendable est un chiffre dont o
 ## Pour aller plus loin
 
 - [What Is Data Lineage? — IBM](https://www.ibm.com/think/topics/data-lineage) — le cadrage et les niveaux de granularité.
-- [The Ultimate Guide To Data Lineage — Monte Carlo](http://montecarlodata.com/blog-data-lineage/) — l'angle opérationnel, orienté incidents.
+- [The Ultimate Guide To Data Lineage — Monte Carlo](https://montecarlo.ai/blog-data-lineage) — l'angle opérationnel, orienté incidents.
 - [dbt — documentation](https://docs.getdbt.com/docs/build/documentation) — le lignage produit automatiquement à partir des dépendances déclarées.
 
 ## Appelée par

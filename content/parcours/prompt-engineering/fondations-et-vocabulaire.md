@@ -58,4 +58,4 @@ Le token est aussi l'unité de facturation et de mesure : trois à quatre caract
 - [Prompt Engineering Guide](https://www.promptingguide.ai/) (DAIR.AI) — panorama des techniques avec les références des papiers d'origine, tenu à jour.
 - [Tiktokenizer](https://tiktokenizer.vercel.app/) — visualiser la tokenisation d'un texte : la manière la plus rapide de comprendre pourquoi le français coûte plus cher.
 - [Let's build the GPT Tokenizer](https://www.youtube.com/watch?v=zduSFxRajkE), Andrej Karpathy — deux heures qui rendent définitivement concrète l'unité de facturation.
-- [Documentation « Prompt engineering » d'Anthropic](https://docs.claude.com/en/docs/build-with-claude/prompt-engineering/overview) — la vue fournisseur, utile à confronter au guide OpenAI qui la contredit sur des détails de format.
+- [Documentation « Prompt engineering » d'Anthropic](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview) — la vue fournisseur, utile à confronter au guide OpenAI qui la contredit sur des détails de format.

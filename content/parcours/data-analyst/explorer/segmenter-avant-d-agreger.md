@@ -39,5 +39,5 @@ flowchart TD
 ## Pour apprendre
 
 - [Correlation vs. Causation](https://www.scribbr.com/methodology/correlation-vs-causation/) — court, à garder sous la main pour les réunions, littéralement.
-- [A Refresher on Regression Analysis](https://hbr.org/2015/11/a-refresher-on-regression-analysis) — ce qu'un contrôle par variable apporte et ce qu'il ne règle pas.
+- [A Refresher on Regression Analysis](https://hbr.org/2015/11/a-refresher-on-regression-analysis) *(abonnement ; seul le début est libre)* — ce qu'un contrôle par variable apporte et ce qu'il ne règle pas.
 - [Introduction to Time Series Analysis (NIST)](https://www.itl.nist.gov/div898/handbook/pmc/section4/pmc4.htm) — séparer tendance, saisonnalité et résidu, rigoureusement et gratuitement.

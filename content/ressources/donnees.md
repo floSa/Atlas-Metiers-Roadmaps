@@ -54,7 +54,7 @@ Voir [[notions/entrepot-de-donnees]], [[notions/modelisation-dimensionnelle]] et
 | officiel | [What is dbt](https://www.getdbt.com/product/what-is-dbt) | le cadrage du modèle ELT en dix minutes | débutant |
 | cours | [dbt — Cours officiels](https://learn.getdbt.com/catalog) | gratuits, courts, et les seuls à traiter le versionnement des modèles sérieusement | débutant |
 | officiel | [Apache Airflow — Documentation](https://airflow.apache.org/docs) | DAG, dépendance, reprise sur incident : les notions à comprendre même si l'outil retenu est un autre | intermédiaire |
-| officiel | [Prefect](https://docs.prefect.io/v3/get-started) | l'alternative dont le modèle mental est plus proche de Python ordinaire | intermédiaire |
+| officiel | [Prefect](https://www.prefect.io/docs/v3/get-started) | l'alternative dont le modèle mental est plus proche de Python ordinaire | intermédiaire |
 | officiel | [Apache Spark](https://spark.apache.org/documentation.html) | la référence du traitement distribué, à ouvrir seulement quand le volume l'impose | confirmé |
 | officiel | [Apache Kafka — Quickstart](https://kafka.apache.org/quickstart) | le flux d'événements, monté en trente minutes sur un poste | intermédiaire |
 

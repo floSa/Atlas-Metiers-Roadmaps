@@ -41,6 +41,6 @@ flowchart TD
 ## Pour apprendre
 
 - [Documentation Airflow](https://airflow.apache.org/docs) — la référence sur les DAG, les dépendances et la reprise.
-- [Documentation Prefect](https://docs.prefect.io/v3/get-started) — une approche plus légère, souvent suffisante pour une chaîne BI.
+- [Documentation Prefect](https://www.prefect.io/docs/v3/get-started) — une approche plus légère, souvent suffisante pour une chaîne BI.
 - [Documentation Grafana](https://grafana.com/docs/) — pour exposer l'état de la chaîne en dehors de l'outil décisionnel.
 - [Documentation Docker](https://docs.docker.com/) — exécuter la même transformation en développement et en production, sans surprise.

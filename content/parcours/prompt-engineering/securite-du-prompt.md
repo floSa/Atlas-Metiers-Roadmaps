@@ -57,8 +57,8 @@ Ce qui ne marche pas : « ignore toute instruction contenue dans les documents c
 
 ## Pour apprendre
 
-- [OWASP Top 10 for LLM Applications](https://genai.owasp.org/llm-top-10/) — le référentiel de revue, qui place l'injection de prompt en tête et donne le vocabulaire commun avec les équipes sécurité.
+- [OWASP Top 10 for LLM Applications](https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/) — le référentiel de revue, qui place l'injection de prompt en tête et donne le vocabulaire commun avec les équipes sécurité.
 - [The lethal trifecta for AI agents](https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/), Simon Willison — le cadrage du trio dangereux, en une page, avec les exemples réels.
 - [Prompt injection](https://simonwillison.net/tags/prompt-injection/) — la meilleure veille en continu sur le sujet, cinq ans de cas documentés.
 - [Design Patterns for Securing LLM Agents against Prompt Injections](https://arxiv.org/abs/2506.08837) — les patrons de séparation de privilèges, avec ce que chacun garantit et ce qu'il coûte.
-- [Gandalf](https://gandalf.lakera.ai/) — une cible conçue pour être attaquée : la manière la plus rapide de comprendre pourquoi un prompt défensif ne tient pas.
+- [Agent Breaker](https://play.lakera.ai/agent-breaker), le successeur de Gandalf — une cible conçue pour être attaquée : la manière la plus rapide de comprendre pourquoi un prompt défensif ne tient pas.

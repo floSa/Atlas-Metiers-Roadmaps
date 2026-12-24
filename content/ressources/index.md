@@ -70,7 +70,7 @@ tient — ou pourquoi ça ne tient pas.
 | Évaluer un système RAG | [Ragas](https://docs.ragas.io/en/stable/) | des métriques définies et calculables, pas des impressions |
 | Mettre l'évaluation en intégration continue | [DeepEval](https://www.deepeval.com/) | l'évaluation écrite comme des tests |
 | Instrumenter un système en production | [OpenTelemetry](https://opentelemetry.io/docs/) | le standard à adopter avant de choisir un outil |
-| Exposer des outils à un agent sans ouvrir une porte | [MCP — Spécification d'autorisation](https://modelcontextprotocol.io/specification/2025-11-25/basic/authorization) | la partie du protocole qui décide de la surface d'attaque |
+| Exposer des outils à un agent sans ouvrir une porte | [MCP — Spécification d'autorisation](https://modelcontextprotocol.io/specification/latest/basic/authorization) | la partie du protocole qui décide de la surface d'attaque |
 | Valider un modèle sans se mentir | [scikit-learn — Recherche d'hyperparamètres](https://scikit-learn.org/stable/modules/grid_search.html) | la validation croisée imbriquée, expliquée correctement |
 | Comprendre l'entrepôt de données | [Apache Parquet](https://parquet.apache.org/) | comprendre pourquoi le format colonne est rapide change les choix d'architecture |
 | Traiter un gros fichier sans cluster | [DuckDB](https://duckdb.org/docs/) | la réponse à la plupart des « il faut du distribué » |
@@ -103,9 +103,9 @@ en production. Elles ne s'apprennent pas : elles se vérifient.
 | Avant de | Relire |
 |---|---|
 | Affirmer qu'un lien existe entre deux séries | [Correlation vs. Causation](https://www.scribbr.com/methodology/correlation-vs-causation/) |
-| Lancer un test A/B | [A Refresher on A/B Testing](https://hbr.org/2017/06/a-refresher-on-ab-testing) |
+| Lancer un test A/B | [A Refresher on A/B Testing](https://hbr.org/2017/06/a-refresher-on-ab-testing) *(abonnement ; seul le début est libre)* |
 | Choisir un test statistique | [Choosing the Right Statistical Test](https://www.scribbr.com/statistics/statistical-tests/) |
-| Commenter un coefficient de régression | [A Refresher on Regression Analysis](https://hbr.org/2015/11/a-refresher-on-regression-analysis) |
+| Commenter un coefficient de régression | [A Refresher on Regression Analysis](https://hbr.org/2015/11/a-refresher-on-regression-analysis) *(abonnement ; seul le début est libre)* |
 | Publier un graphique | [10 Guidelines for DataViz Accessibility](https://www.highcharts.com/blog/best-practices/10-guidelines-for-dataviz-accessibility/) et [How To Spot Misleading Charts](https://www.tableau.com/blog/how-spot-misleading-charts-check-axes) |
 | Ouvrir un système à un agent | [OWASP LLM01 — Prompt Injection](https://genai.owasp.org/llmrisk/llm01-prompt-injection/) |
 | Présenter un arbitrage de périmètre | [Project management triangle](https://asana.com/resources/project-management-triangle) |

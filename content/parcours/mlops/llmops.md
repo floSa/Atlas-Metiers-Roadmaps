@@ -68,4 +68,4 @@ Un **jeu de régression figé** de quelques centaines de cas annotés, rejoué �
 - [Langfuse — Documentation](https://langfuse.com/docs) — une implémentation courante des traces hiérarchiques et de l'évaluation en ligne.
 - [vLLM — Documentation](https://docs.vllm.ai/en/latest/) — traitement par lots continu, attention paginée, et le dimensionnement du cache d'attention.
 - [SGLang](https://github.com/sgl-project/sglang) — l'autre moteur de service à haut débit, utile pour comparer les arbitrages.
-- [OWASP Top 10 for LLM Applications](https://genai.owasp.org/llm-top-10/) — la liste de référence des défaillances de sécurité propres à ces systèmes.
+- [OWASP Top 10 for LLM Applications](https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/) — la liste de référence des défaillances de sécurité propres à ces systèmes.

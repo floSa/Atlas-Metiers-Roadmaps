@@ -48,7 +48,7 @@ Le red teamer évalue aussi la détection : l'attaque a-t-elle produit une alert
 
 - [What is LLM observability? — IBM](https://www.ibm.com/think/topics/llm-observability) — le cadrage conceptuel, court.
 - [Langfuse — documentation](https://langfuse.com/docs) — outil open source, utile aussi comme modèle de ce qu'il faut tracer.
-- [LangSmith — documentation](https://docs.smith.langchain.com/) — l'alternative la plus répandue, intégrée à l'évaluation.
+- [LangSmith — documentation](https://docs.langchain.com/langsmith/observability) — l'alternative la plus répandue, intégrée à l'évaluation.
 - [Helicone — démarrage rapide](https://docs.helicone.ai/getting-started/quick-start) — l'approche par passerelle, la moins intrusive à mettre en place.
 
 ## Appelée par

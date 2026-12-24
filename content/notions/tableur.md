@@ -41,7 +41,7 @@ C'est l'outil qu'on n'évite pas, et c'est aussi le concurrent : un chiffre just
 
 ## Pour aller plus loin
 
-- [Excel — formation officielle Microsoft](https://support.microsoft.com/en-us/office/excel-video-training-9bc05390-e94c-46af-a5b3-d7c22f6990bb) — le socle, par l'éditeur.
+- [Excel — aide officielle Microsoft](https://support.microsoft.com/en-us/excel/) — le socle, par l'éditeur.
 - [Master Data Cleaning Essentials on Excel in 10 Minutes](https://www.youtube.com/watch?v=jxq4-KSB_OA) — le nettoyage de base, rapide et applicable.
 - [Exploratory Data Analysis in Excel](https://www.scaler.com/topics/exploratory-data-analysis-projects/) — jusqu'où on peut aller sans sortir de l'outil.
 

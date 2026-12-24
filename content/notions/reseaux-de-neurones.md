@@ -41,7 +41,7 @@ L'accès aux gradients change tout. En boîte blanche, on construit une perturba
 
 ## Pour aller plus loin
 
-- [Introduction to Deep Learning — IBM](https://www.ibm.com/topics/deep-learning) — le cadrage, sans mathématiques.
+- [Introduction to Deep Learning — IBM](https://www.ibm.com/think/topics/deep-learning) — le cadrage, sans mathématiques.
 - [Neural networks: Activation functions — Google Developers](https://developers.google.com/machine-learning/crash-course/neural-networks/activation-functions) — le point qui fait la différence entre un réseau et une régression.
 - [Neural network models — scikit-learn](https://scikit-learn.org/stable/modules/neural_networks_supervised.html) — l'implémentation minimale, utile pour expérimenter sans infrastructure.
 

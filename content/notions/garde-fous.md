@@ -47,7 +47,7 @@ Ce qui est propre au red teaming, c'est de tester les garde-fous **dans l'ordre 
 ## Pour aller plus loin
 
 - [How to Build Safe AI Agents: Best Practices for Guardrails](https://medium.com/@sahin.samia/how-to-build-safe-ai-agents-best-practices-for-guardrails-and-oversight-a0085b50c022) — le panorama côté agents, où la question des actions domine.
-- [Moderation API — OpenAI](https://platform.openai.com/docs/guides/moderation) — un filtre de contenu prêt à l'emploi, et ses limites documentées.
+- [Moderation API — OpenAI](https://developers.openai.com/api/docs/guides/moderation) — un filtre de contenu prêt à l'emploi, et ses limites documentées.
 - [Reduce hallucinations — Anthropic](https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/reduce-hallucinations) — les techniques de fiabilisation en amont du filtrage.
 - [How to Bypass Azure AI Content Safety Guardrails](https://mindgard.ai/blog/bypassing-azure-ai-content-safety-guardrails) — à lire pour calibrer ce qu'un filtre commercial garantit réellement.
 

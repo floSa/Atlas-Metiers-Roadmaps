@@ -58,6 +58,6 @@ flowchart TD
 
 - [scikit-learn — Common pitfalls and recommended practices](https://scikit-learn.org/stable/common_pitfalls.html) — la page qui traite explicitement la fuite par prétraitement et le mauvais usage du découpage.
 - [scikit-learn — Pipelines et ColumnTransformer](https://scikit-learn.org/stable/modules/compose.html) — la mécanique exacte qui empêche la fuite, avec les exemples de composition par type de colonne.
-- [Data Preparation and Feature Engineering](https://developers.google.com/machine-learning/data-prep) — le guide court de Google sur la construction de variables.
+- [Data Preparation and Feature Engineering](https://developers.google.com/machine-learning/crash-course/numerical-data?hl=fr) — le guide court de Google sur la construction de variables.
 - [Python for Data Analysis](https://wesmckinney.com/book/) — libre en ligne, la référence sur la manipulation tabulaire par l'auteur de pandas.
-- [Documentation DuckDB](https://duckdb.org/docs/) et [documentation Polars](https://docs.pola.rs/) — le SQL sur fichiers colonnes et le tableau de données multi-cœur, dès que la mémoire devient contraignante.
+- [Documentation DuckDB](https://duckdb.org/docs/) et [documentation Polars](https://docs.polars.io/) — le SQL sur fichiers colonnes et le tableau de données multi-cœur, dès que la mémoire devient contraignante.

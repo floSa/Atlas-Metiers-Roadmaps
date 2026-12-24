@@ -42,8 +42,8 @@ L'exercice se mène avec le client, pas pour lui, et il produit un livrable que 
 ## Pour aller plus loin
 
 - [NIST AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework) — le vocabulaire commun et le cycle cartographier / mesurer / gérer / gouverner.
-- [OWASP Top 10](https://owasp.org/www-project-top-ten/) — le socle applicatif, qui reste la source de la majorité des constats.
-- [OWASP API Security Project](https://owasp.org/www-project-api-security/) — la surface qui concentre le risque sur les systèmes agentiques.
+- [OWASP Top 10](https://owasp.org/projects/top-ten) — le socle applicatif, qui reste la source de la majorité des constats.
+- [OWASP API Security Project](https://owasp.org/projects/api-security-project) — la surface qui concentre le risque sur les systèmes agentiques.
 
 ## Appelée par
 

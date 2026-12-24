@@ -54,7 +54,7 @@ Conséquence pratique souvent manquée : une bonne part du travail consiste dés
 
 ## Pour apprendre
 
-- [Effective context engineering for AI agents](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents) — compaction, sous-agents et mémoire externe, par ceux qui exploitent des agents en production.
+- [Effective context engineering for AI agents](https://www.anthropic.com/research/effective-context-engineering-for-ai-agents) — compaction, sous-agents et mémoire externe, par ceux qui exploitent des agents en production.
 - [Lost in the Middle: How Language Models Use Long Contexts](https://arxiv.org/abs/2307.03172) — le papier qui a établi la dégradation par position, et la raison d'ordonner un prompt.
-- [Context Engineering for Agents](https://blog.langchain.com/context-engineering-for-agents/) (LangChain) — la taxonomie écrire / sélectionner / compresser / isoler, courte et opérationnelle.
+- [Context Engineering for Agents](https://www.langchain.com/blog/context-engineering-for-agents) (LangChain) — la taxonomie écrire / sélectionner / compresser / isoler, courte et opérationnelle.
 - [How Long Contexts Fail](https://www.dbreunig.com/2025/06/22/how-contexts-fail-and-how-to-fix-them.html), Drew Breunig — les quatre modes d'échec d'un contexte long, avec des exemples reproductibles.

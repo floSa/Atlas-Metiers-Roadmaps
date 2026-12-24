@@ -26,7 +26,7 @@ D'où la règle appliquée ici : **quand une ressource est un contenu d'éditeur
 | Type | Ressource | Ce qu'elle apporte | Niveau |
 |---|---|---|---|
 | article | [Requirements Gathering in Software Engineering](https://www.jamasoftware.com/requirements-management-guide/requirements-gathering-and-management-processes/what-is-requirements-gathering/) | le plus consistant sur le recueil des exigences. **Contenu d'un éditeur d'outil de gestion des exigences**, à lire en le sachant | intermédiaire |
-| cours | [Requirements Gathering in Business Analysis](https://www.coursera.org/learn/requirements-gathering-in-business-analysis) | cours complet, format long. Utile si le cadrage est le point faible | débutant |
+| cours | [Requirements Gathering in Business Analysis](https://www.coursera.org/learn/requirements-gathering-in-business-analysis) *(cours payant, essai possible)* | cours complet, format long. Utile si le cadrage est le point faible | débutant |
 | article | [Use Case Discovery & System Scoping](https://academy.openai.com/public/clubs/builders-etkn1/videos/ai-techniques-production-use-case-discovery-and-system-scoping-2025-12-11) | le plus proche du métier réel, et daté — ce qui compte sur un sujet qui bouge | intermédiaire |
 | article | [Project management triangle](https://asana.com/resources/project-management-triangle) | le triangle périmètre-délai-qualité, correctement exposé. L'outil de conversation le plus utile en comité de pilotage | débutant |
 
@@ -55,7 +55,7 @@ comme un apport propre de cet atlas dans [[notions/reingenierie-de-processus]] e
 | Type | Ressource | Ce qu'elle apporte | Niveau |
 |---|---|---|---|
 | article | [Stakeholder Management Guide](https://simplystakeholders.com/resources/guides/stakeholder-management/) | le cadre classique — cartographie influence/intérêt, plan d'engagement. Généraliste, et **contenu d'un éditeur de logiciel** | débutant |
-| article | [15 Rules for Negotiating a Job Offer](https://hbr.org/2014/04/15-rules-for-negotiating-a-job-offer) | rangé ici et non dans une rubrique carrière : c'est le meilleur texte court sur la négociation quand les deux parties doivent continuer à travailler ensemble après | débutant |
+| article | [15 Rules for Negotiating a Job Offer](https://hbr.org/2014/04/15-rules-for-negotiating-a-job-offer) *(abonnement ; seul le début est libre)* | rangé ici et non dans une rubrique carrière : c'est le meilleur texte court sur la négociation quand les deux parties doivent continuer à travailler ensemble après | débutant |
 | officiel | [Roadmap Technical Writer](https://roadmap.sh/technical-writer) | le renvoi de l'amont pour la rédaction technique. Ce qui reste quand le FDE part est de la documentation, ou rien | débutant |
 
 Voir [[notions/gestion-parties-prenantes]] et [[notions/conduite-du-changement]].

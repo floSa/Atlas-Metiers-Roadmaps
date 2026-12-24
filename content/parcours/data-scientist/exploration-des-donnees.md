@@ -50,7 +50,7 @@ flowchart TD
 
 ## Pour apprendre
 
-- [Data Preparation and Feature Engineering](https://developers.google.com/machine-learning/data-prep) — le guide court de Google sur la construction de variables et les pièges de préparation.
+- [Data Preparation and Feature Engineering](https://developers.google.com/machine-learning/crash-course/numerical-data?hl=fr) — le guide court de Google sur la construction de variables et les pièges de préparation.
 - [scikit-learn — Common pitfalls and recommended practices](https://scikit-learn.org/stable/common_pitfalls.html) — la page qui traite explicitement la fuite par préparation et le mauvais usage du découpage.
 - [Data Leakage — Kaggle Learn](https://www.kaggle.com/code/alexisbcook/data-leakage) — la leçon courte et concrète, avec les deux formes classiques de fuite et leur détection.
 - [ydata-profiling](https://docs.profiling.ydata.ai/latest/) — le profilage automatisé d'un jeu de données en une commande.

@@ -59,7 +59,7 @@ Sur la forme, trois règles suffisent. La clarté bat la contrainte : « produis
 
 ## Pour apprendre
 
-- [Prompt engineering](https://platform.openai.com/docs/guides/prompt-engineering) (OpenAI) et [la documentation équivalente d'Anthropic](https://docs.claude.com/en/docs/build-with-claude/prompt-engineering/overview) — les deux se contredisent sur des détails de format, ce qui est en soi l'enseignement principal : mesure sur ton modèle.
+- [Prompt engineering](https://developers.openai.com/api/docs/guides/prompt-engineering) (OpenAI) et [la documentation équivalente d'Anthropic](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview) — les deux se contredisent sur des détails de format, ce qui est en soi l'enseignement principal : mesure sur ton modèle.
 - [What We Learned from a Year of Building with LLMs](https://applied-llms.org/) — le retour d'expérience collectif le plus dense sur la mise en production, section par section.
 - [OpenTelemetry — Generative AI conventions](https://opentelemetry.io/docs/specs/semconv/gen-ai/) — la convention de nommage des traces d'appel de modèle, à adopter avant d'en inventer une.
 - [Langfuse](https://langfuse.com/docs) — tracing, gestion de versions de prompts et suivi de coût, en source ouverte et auto-hébergeable.

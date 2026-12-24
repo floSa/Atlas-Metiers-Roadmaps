@@ -35,6 +35,6 @@ flowchart LR
 
 ## Pour apprendre
 
-- [A Refresher on A/B Testing — HBR](https://hbr.org/2017/06/a-refresher-on-ab-testing) — le rappel de protocole à relire avant tout test.
+- [A Refresher on A/B Testing — HBR](https://hbr.org/2017/06/a-refresher-on-ab-testing) *(abonnement ; seul le début est libre)* — le rappel de protocole à relire avant tout test.
 - [Type I and Type II Errors — Scribbr](https://www.scribbr.com/statistics/type-i-and-type-ii-errors/) — ce que l'arrêt anticipé fait exactement aux taux d'erreur.
 - [Statistical Tests — Scribbr](https://www.scribbr.com/statistics/statistical-tests/) — comment choisir le test correspondant à la métrique retenue.

@@ -60,6 +60,6 @@ L'**ombre** envoie le trafic réel au nouveau modèle, enregistre ses réponses 
 
 - [Apache Airflow Docs](https://airflow.apache.org/docs) — la référence sur les graphes, les reprises et les dates d'exécution.
 - [Kubeflow](https://www.kubeflow.org/) — les pipelines conteneurisés natifs cluster, avec recherche d'hyperparamètres et service intégrés.
-- [Dagster Documentation](https://docs.dagster.io/) — l'orientation asset, typage des entrées et sorties compris.
+- [Dagster Documentation](https://dagster.io/docs) — l'orientation asset, typage des entrées et sorties compris.
 - [Argo CD — Documentation](https://argo-cd.readthedocs.io/en/stable/) — le modèle GitOps qui fait du retour arrière une opération ordinaire.
 - [What is orchestration?](https://www.redhat.com/en/topics/automation/what-is-orchestration) — la mise au point de vocabulaire, courte, avant les documentations d'outils.

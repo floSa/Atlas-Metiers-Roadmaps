@@ -60,6 +60,6 @@ Entrepôt et lac ont convergé : les entrepôts lisent des fichiers sur stockage
 - [Andy Pavlo — Intro to Database Systems (CMU)](https://15445.courses.cs.cmu.edu/) — le cours public le plus solide sur les entrailles des moteurs : stockage, index, transactions.
 - [Data Lake VS Data Warehouse](https://towardsdatascience.com/data-lake-vs-data-warehouse-2e3df551b800/) — la comparaison qui évite de confondre les deux dans une réunion d'architecture.
 - [Apache Iceberg — Documentation](https://iceberg.apache.org/docs/latest/) — le format de table ouvert et ce que le time travel change en pratique.
-- [BigQuery overview](https://cloud.google.com/bigquery/docs/introduction) — un entrepôt sans serveur expliqué par son éditeur, à lire pour le modèle de facturation.
+- [BigQuery overview](https://docs.cloud.google.com/bigquery/docs/introduction?hl=fr) — un entrepôt sans serveur expliqué par son éditeur, à lire pour le modèle de facturation.
 - [Snowflake in 20 minutes](https://docs.snowflake.com/en/user-guide/tutorials/snowflake-in-20minutes) — la séparation stockage-calcul éprouvée en une session.
 - [PostgreSQL Website](https://www.postgresql.org/) — la documentation de référence, et le défaut raisonnable tant qu'on n'a pas démontré le contraire.

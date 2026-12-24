@@ -56,5 +56,5 @@ L'orchestrateur, lui, ne transforme pas. Il déclenche, réessaie, planifie, ale
 - [dbt Documentation](https://docs.getdbt.com/docs/build/documentation) — la référence sur les modèles, les tests et la documentation générée.
 - [dbt Official Courses](https://learn.getdbt.com/catalog) — les cours gratuits de l'éditeur, le chemin le plus court vers un premier projet propre.
 - [Apache Airflow Docs](https://airflow.apache.org/docs) — la documentation officielle, à lire en particulier sur les dates d'exécution et les reprises.
-- [Dagster Documentation](https://docs.dagster.io/) — pour comprendre l'orientation asset en pratique, même si vous restez sur Airflow.
+- [Dagster Documentation](https://dagster.io/docs) — pour comprendre l'orientation asset en pratique, même si vous restez sur Airflow.
 - [Building Pipelines In Apache Airflow – For Beginners](https://towardsdatascience.com/building-pipelines-in-apache-airflow-for-beginners-58f87a1512d5/) — un premier graphe complet, commenté.

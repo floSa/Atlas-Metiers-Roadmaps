@@ -52,7 +52,7 @@ DSPy a rendu l'approche courante en déplaçant le curseur. On déclare une **si
 
 ## Pour apprendre
 
-- [Documentation DSPy](https://dspy.ai/) — signatures, modules et optimiseurs ; le meilleur point d'entrée sur l'optimisation programmatique, avec des exemples exécutables.
+- [Documentation DSPy](https://dspy.ai/current/) — signatures, modules et optimiseurs ; le meilleur point d'entrée sur l'optimisation programmatique, avec des exemples exécutables.
 - [Large Language Models Are Human-Level Prompt Engineers](https://arxiv.org/abs/2211.01910) — le papier fondateur, court, qui pose la boucle génération / notation / sélection.
 - [DSPy: Compiling Declarative Language Model Calls into Self-Improving Pipelines](https://arxiv.org/abs/2310.03714) — l'article du cadre, utile pour comprendre ce que « compiler un prompt » veut dire précisément.
 - [Optimizing Instructions and Demonstrations for Multi-Stage LM Programs](https://arxiv.org/abs/2406.11695) — l'optimiseur MIPRO et la démonstration que le choix des exemples pèse plus que l'instruction.

@@ -36,7 +36,7 @@ flowchart LR
 
 ## Pour apprendre
 
-- [RFC 4180](https://www.rfc-editor.org/rfc/rfc4180) — la spécification du CSV, courte, et utile surtout pour comprendre à quel point elle est peu respectée.
+- [RFC 4180](https://www.rfc-editor.org/info/rfc4180/) — la spécification du CSV, courte, et utile surtout pour comprendre à quel point elle est peu respectée.
 - [DuckDB — Import CSV](https://duckdb.org/docs/stable/data/csv/overview) — le lecteur le plus tolérant et le plus explicite sur ce qu'il a deviné.
 - [pandas — Lecture et écriture](https://pandas.pydata.org/docs/user_guide/io.html) — la liste complète des options de typage et de format, à garder sous la main.
 - [Apache Parquet](https://parquet.apache.org/) — le format qui supprime le problème pour toutes les étapes suivantes.

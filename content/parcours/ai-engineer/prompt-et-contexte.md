@@ -52,7 +52,7 @@ Un agent qui tourne dix tours voit sa fenêtre se remplir de sorties d'outils, e
 ## Pour apprendre
 
 - [Claude — Prompt engineering](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview) — la présentation la plus structurée des techniques, par ordre d'effet réel.
-- [Gemini — Stratégies de prompt](https://ai.google.dev/gemini-api/docs/prompting-strategies) — le même terrain vu par un autre éditeur ; les écarts sont instructifs.
+- [Gemini — Stratégies de prompt](https://aistudio.google.com/docs/prompting-strategies) — le même terrain vu par un autre éditeur ; les écarts sont instructifs.
 - [OpenAI — Appel de fonctions](https://developers.openai.com/api/docs/guides/function-calling) — le mécanisme qui transforme un modèle en pièce d'un système.
-- [Gemini — Sortie structurée](https://ai.google.dev/gemini-api/docs/structured-output) — contraindre la forme de la réponse, la seule façon de chaîner sans analyser du texte libre.
+- [Gemini — Sortie structurée](https://aistudio.google.com/docs/structured-output) — contraindre la forme de la réponse, la seule façon de chaîner sans analyser du texte libre.
 - [Chain-of-Thought Prompting Elicits Reasoning in LLMs](https://arxiv.org/abs/2201.11903) — Wei et al., 2022 : l'article d'origine, à lire plutôt que ses résumés.

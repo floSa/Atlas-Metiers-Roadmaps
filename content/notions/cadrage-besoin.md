@@ -51,7 +51,7 @@ La spécification porte sur une **définition de mesure**, pas sur une fonctionn
 
 - [Requirements Gathering in Software Engineering](https://www.jamasoftware.com/requirements-management-guide/requirements-gathering-and-management-processes/what-is-requirements-gathering/) — le cadre classique, à prendre pour ses techniques d'entretien plus que pour son formalisme.
 - [How to effectively scope your software projects](https://www.freecodecamp.org/news/how-to-effectively-scope-your-software-projects-from-planning-to-execution-e96cbcac54b9/) — le versant délimitation de périmètre.
-- [Requirements Gathering in Business Analysis — Coursera](https://www.coursera.org/learn/requirements-gathering-in-business-analysis) — cours complet si le sujet doit être travaillé en profondeur.
+- [Requirements Gathering in Business Analysis — Coursera](https://www.coursera.org/learn/requirements-gathering-in-business-analysis) *(cours payant, essai possible)* — cours complet si le sujet doit être travaillé en profondeur.
 
 ## Appelée par
 

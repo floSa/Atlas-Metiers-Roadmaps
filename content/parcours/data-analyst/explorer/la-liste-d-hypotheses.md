@@ -37,5 +37,5 @@ flowchart LR
 ## Pour apprendre
 
 - [Type I & Type II Errors](https://www.scribbr.com/statistics/type-i-and-type-ii-errors/) — la distinction qu'on croit connaître et qu'on inverse en réunion.
-- [A Refresher on A/B Testing](https://hbr.org/2017/06/a-refresher-on-ab-testing) — le rappel de protocole à relire avant tout test, y compris le dixième.
+- [A Refresher on A/B Testing](https://hbr.org/2017/06/a-refresher-on-ab-testing) *(abonnement ; seul le début est libre)* — le rappel de protocole à relire avant tout test, y compris le dixième.
 - [OpenIntro Statistics](https://www.openintro.org/book/os/) — les chapitres sur l'inférence, pour savoir ce qu'une hypothèse engage.

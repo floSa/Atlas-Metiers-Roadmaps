@@ -57,4 +57,4 @@ flowchart TD
 - [Python Data Science Handbook](https://jakevdp.github.io/PythonDataScienceHandbook/) — libre, avec carnets exécutables, pour NumPy, pandas et la visualisation.
 - [R for Data Science](https://r4ds.hadley.nz/) — la référence libre du tidyverse, deuxième édition.
 - [Documentation uv](https://docs.astral.sh/uv/) et [documentation ruff](https://docs.astral.sh/ruff/) — les deux outils qui remplacent la pile historique d'environnement et de qualité de code.
-- [Documentation DuckDB](https://duckdb.org/docs/) et [documentation Polars](https://docs.pola.rs/) — le SQL analytique sur fichiers colonnes et le tableau de données multi-cœur, à connaître avant d'envisager un cluster.
+- [Documentation DuckDB](https://duckdb.org/docs/) et [documentation Polars](https://docs.polars.io/) — le SQL analytique sur fichiers colonnes et le tableau de données multi-cœur, à connaître avant d'envisager un cluster.

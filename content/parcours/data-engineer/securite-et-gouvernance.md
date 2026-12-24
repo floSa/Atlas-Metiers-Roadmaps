@@ -65,4 +65,4 @@ flowchart TD
 - [The EU AI Act Explorer](https://artificialintelligenceact.eu/ai-act-explorer/) — le règlement européen sur l'IA, navigable par obligation et par niveau de risque.
 - [OpenMetadata — Documentation](https://docs.open-metadata.org/) — un catalogue libre, à installer pour comprendre ce que recouvrent découverte, lignage et qualité réunis.
 - [DataHub — Documentation](https://docs.datahub.com/docs) — l'autre catalogue libre de référence, à comparer au précédent.
-- [What is Data Lineage? - IBM](https://www.ibm.com/topics/data-lineage) — la mise au point de vocabulaire avant de choisir un outil.
+- [What is Data Lineage? - IBM](https://www.ibm.com/think/topics/data-lineage) — la mise au point de vocabulaire avant de choisir un outil.

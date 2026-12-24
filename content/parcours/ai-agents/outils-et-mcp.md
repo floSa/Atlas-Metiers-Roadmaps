@@ -58,7 +58,7 @@ MCP standardise cette exposition, ce qui évite de réécrire un connecteur par 
 
 - [Model Context Protocol](https://modelcontextprotocol.io/introduction) — la spécification et son introduction : la source, pas un commentaire.
 - [MCP — Construire un serveur](https://modelcontextprotocol.io/docs/develop/build-server) — le tutoriel officiel, court et suffisant pour un premier serveur.
-- [MCP — Spécification d'autorisation](https://modelcontextprotocol.io/specification/2025-11-25/basic/authorization) — la partie qui décide si votre agent devient une porte d'entrée. À lire avant d'exposer quoi que ce soit.
+- [MCP — Spécification d'autorisation](https://modelcontextprotocol.io/specification/latest/basic/authorization) — la partie qui décide si votre agent devient une porte d'entrée. À lire avant d'exposer quoi que ce soit.
 - [Hugging Face — MCP Course](https://huggingface.co/learn/mcp-course/en/unit0/introduction) — parcours gratuit avec exercices, sur le protocole et ses clients.
 - [Hugging Face — Les outils](https://huggingface.co/learn/agents-course/en/unit1/tools) — la notion d'outil expliquée sans cadre propriétaire.
 - [modelcontextprotocol](https://github.com/modelcontextprotocol/modelcontextprotocol) — les SDK et la spécification en version suivie.

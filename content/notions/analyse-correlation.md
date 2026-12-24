@@ -43,7 +43,7 @@ L'enjeu est la diffusion. Les « informations automatiques » des plateformes d�
 ## Pour aller plus loin
 
 - [Correlation vs. Causation — Scribbr](https://www.scribbr.com/methodology/correlation-vs-causation/) — la distinction traitée sérieusement, avec les designs qui permettent de conclure.
-- [Correlation Analysis — DATAtab](https://datatab.net/tutorial/correlation) — quel coefficient pour quel type de données.
+- [Correlation Analysis — DATAtab](https://numiqo.com/tutorial/correlation) — quel coefficient pour quel type de données.
 - [Correlation does not imply causation — Wikipédia](https://en.wikipedia.org/wiki/Correlation_does_not_imply_causation) — la typologie des faux liens, avec des exemples célèbres.
 
 ## Appelée par

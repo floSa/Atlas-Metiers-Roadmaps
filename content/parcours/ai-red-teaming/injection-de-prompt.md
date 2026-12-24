@@ -60,7 +60,7 @@ Le chemin à démontrer est toujours le même triplet. Une **entrée non fiable*
 ## Pour apprendre
 
 - [OWASP LLM01 — Prompt Injection](https://genai.owasp.org/llmrisk/llm01-prompt-injection/) — la fiche du risque n°1, avec scénarios et atténuations : le vocabulaire commun avec les équipes sécurité.
-- [Mitigating Prompt Injection Attacks](https://research.nccgroup.com/2023/12/01/mitigating-prompt-injection-attacks/) — l'analyse des atténuations **et de leurs limites**, ce qui est plus rare que la liste des attaques.
+- [Prompt injection, la série de Simon Willison](https://simonwillison.net/series/prompt-injection/) — l'analyse des atténuations **et de leurs limites**, ce qui est plus rare que la liste des attaques.
 - [How to Prevent Indirect Prompt Injection Attacks](https://www.cobalt.io/blog/how-to-prevent-indirect-prompt-injection-attacks) — l'angle indirect traité côté parade, du point de vue de l'équipe qui déploie.
 - [GitHub MCP Exploited: Accessing Private Repositories via MCP](https://invariantlabs.ai/blog/mcp-github-vulnerability) — un cas réel et complet : entrée non fiable, capacité d'action, canal de sortie.
 - [[parcours/ai-agents/index|AI Agents]] — la boucle agentique, ses outils et sa mémoire : le système qu'on teste ici.

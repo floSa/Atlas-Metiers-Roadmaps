@@ -40,7 +40,7 @@ Le BI Analyst consomme le lac plus qu'il ne le construit, et son angle est la fi
 
 ## Pour aller plus loin
 
-- [Data Lake Definition — Microsoft Azure](https://azure.microsoft.com/en-gb/resources/cloud-computing-dictionary/what-is-a-data-lake) — la définition et les cas d'usage.
+- [Data Lake Definition — Microsoft Azure](https://www.microsoft.com/en-gb/microsoft-fabric/resources/data-101/what-is-a-data-lake) — la définition et les cas d'usage.
 - [Data Lake VS Data Warehouse](https://towardsdatascience.com/data-lake-vs-data-warehouse-2e3df551b800/) — la comparaison, avec les critères de choix.
 - [What is a Data Lake?](https://www.youtube.com/watch?v=LxcH6z8TFpI) — l'introduction en vidéo courte.
 

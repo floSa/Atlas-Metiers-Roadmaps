@@ -37,7 +37,7 @@ flowchart LR
 
 ## Pour apprendre
 
-- [Great Expectations](https://docs.greatexpectations.io/) — la formalisation complète des attentes sur un jeu de données, avec rapport lisible par le métier.
-- [Pandera](https://pandera.readthedocs.io/) — plus léger : des schémas déclarés à côté du code d'analyse, vérifiés à l'exécution.
+- [Great Expectations](https://docs.greatexpectations.io/docs/home/) — la formalisation complète des attentes sur un jeu de données, avec rapport lisible par le métier.
+- [Pandera](https://pandera.readthedocs.io/en/stable/) — plus léger : des schémas déclarés à côté du code d'analyse, vérifiés à l'exécution.
 - [dbt — Documentation](https://docs.getdbt.com/docs/build/documentation) — à lire comme un catalogue de pratiques de test et de documentation, même sans adopter l'outil.
 - [DVC — Prise en main](https://doc.dvc.org/start) — versionner les données et les étapes pour que « rejouer » veuille dire quelque chose de vérifiable.

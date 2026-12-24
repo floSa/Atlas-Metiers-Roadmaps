@@ -38,5 +38,5 @@ flowchart LR
 
 - [Claude Code](https://code.claude.com/docs/en/overview) — l'usage dans un dossier versionné, où le modèle voit les scripts et le schéma.
 - [Claude — Réduire les hallucinations](https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/reduce-hallucinations) — les techniques qui réduisent l'invention de noms de colonnes, et leurs limites.
-- [Cursor](https://cursor.com/docs) — l'assistant intégré à l'éditeur, pour qui travaille surtout en notebooks et scripts.
+- [Grok Build](https://docs.grok.com/build), le nouveau nom de Cursor — l'assistant intégré à l'éditeur, pour qui travaille surtout en notebooks et scripts.
 - [SQL Window Functions](https://www.thoughtspot.com/sql-tutorial/sql-window-functions) — parce que relire suppose de connaître, et que le fenêtrage est ce qui se relit le plus mal.

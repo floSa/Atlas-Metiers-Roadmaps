@@ -100,7 +100,7 @@ frappe ou un slug inventé.
 | `pandas` | DataFrame, opérations, pièges de performance | Data Analyst, BI Analyst |
 | `python-pour-la-data` | environnement, bibliothèques, notebooks | Data Analyst |
 | `r-et-tidyverse` | dplyr, ggplot2, quand R plutôt que Python | Data Analyst, BI Analyst |
-| `assistants-de-codage` | Claude Code, Cursor, Codex — usages réels | AI Product Builder, Data Analyst |
+| `assistants-de-codage` | Claude Code, Grok Build (ex-Cursor), Codex — usages réels | AI Product Builder, Data Analyst |
 
 ## IA générative
 

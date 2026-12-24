@@ -19,11 +19,11 @@ capacités, rarement ses limites.
 |---|---|---|---|
 | officiel | [OpenAI — API Reference](https://developers.openai.com/api/reference/overview) | la référence de l'API la plus répandue, paramètre par paramètre | intermédiaire |
 | officiel | [Claude — Messages API](https://platform.claude.com/docs/en/api/messages) | le format de conversation, les blocs de contenu, l'usage d'outils | intermédiaire |
-| officiel | [Gemini API](https://ai.google.dev/gemini-api/docs) | la troisième famille à connaître, notamment sur le multimodal | intermédiaire |
+| officiel | [Gemini API](https://aistudio.google.com/docs) | la troisième famille à connaître, notamment sur le multimodal | intermédiaire |
 | officiel | [Claude — Fenêtres de contexte](https://platform.claude.com/docs/en/build-with-claude/context-windows) | ce qui occupe réellement le contexte, et pourquoi il se remplit plus vite que prévu | intermédiaire |
 | officiel | [Claude — Comptage de jetons](https://platform.claude.com/docs/en/build-with-claude/token-counting) | compter avant d'appeler : la base de tout budget d'inférence | débutant |
 | officiel | [OpenAI — Appel de fonctions](https://developers.openai.com/api/docs/guides/function-calling) | le mécanisme qui transforme un modèle en pièce d'un système | intermédiaire |
-| officiel | [Gemini — Sortie structurée](https://ai.google.dev/gemini-api/docs/structured-output) | contraindre la forme de la réponse, la seule façon de chaîner sans analyser du texte libre | intermédiaire |
+| officiel | [Gemini — Sortie structurée](https://aistudio.google.com/docs/structured-output) | contraindre la forme de la réponse, la seule façon de chaîner sans analyser du texte libre | intermédiaire |
 | code | [OpenAI Cookbook](https://github.com/openai/openai-cookbook) | des exemples qui tournent, maintenus par l'éditeur — le meilleur point d'entrée pratique | débutant |
 | officiel | [Hugging Face — Hub](https://huggingface.co/docs/hub/en/index) | comment sont distribués modèles, jeux de données et démonstrations | débutant |
 | officiel | [Ollama](https://ollama.com/) | faire tourner un modèle ouvert en local. La façon la moins chère de tester une idée, et la seule quand les données ne sortent pas | intermédiaire |
@@ -39,7 +39,7 @@ qui explique *pourquoi* une formulation change la sortie vaut dix listes d'astuc
 | Type | Ressource | Ce qu'elle apporte | Niveau |
 |---|---|---|---|
 | officiel | [Claude — Prompt engineering](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview) | la présentation la plus structurée des techniques, par ordre d'effet réel | débutant |
-| officiel | [Gemini — Stratégies de prompt](https://ai.google.dev/gemini-api/docs/prompting-strategies) | le même terrain vu par un autre éditeur ; les écarts sont instructifs | débutant |
+| officiel | [Gemini — Stratégies de prompt](https://aistudio.google.com/docs/prompting-strategies) | le même terrain vu par un autre éditeur ; les écarts sont instructifs | débutant |
 | article | [Prompting Guide — Chain of Thought](https://www.promptingguide.ai/techniques/cot) | la technique et ses limites, sans promesse excessive | débutant |
 | article | [Chain-of-Thought Prompting Elicits Reasoning in LLMs](https://arxiv.org/abs/2201.11903) | l'article d'origine (Wei et al., 2022) — à lire plutôt que ses résumés | confirmé |
 | article | [Attention Is All You Need](https://arxiv.org/abs/1706.03762) | Vaswani et al., 2017. L'architecture dont tout le reste descend ; on gagne à l'avoir lue une fois | confirmé |
@@ -70,7 +70,7 @@ Le découpage, le reclassement et les échecs typiques de récupération sont tr
 | Type | Ressource | Ce qu'elle apporte | Niveau |
 |---|---|---|---|
 | norme | [Model Context Protocol](https://modelcontextprotocol.io/) | la spécification du protocole d'accès aux outils. La source, pas un commentaire | intermédiaire |
-| norme | [MCP — Spécification d'autorisation](https://modelcontextprotocol.io/specification/2025-11-25/basic/authorization) | la partie qui décide si votre agent devient une porte d'entrée. À lire avant d'exposer quoi que ce soit | confirmé |
+| norme | [MCP — Spécification d'autorisation](https://modelcontextprotocol.io/specification/latest/basic/authorization) | la partie qui décide si votre agent devient une porte d'entrée. À lire avant d'exposer quoi que ce soit | confirmé |
 | officiel | [MCP — Construire un serveur](https://modelcontextprotocol.io/docs/develop/build-server) | le tutoriel officiel, court et suffisant pour un premier serveur | intermédiaire |
 | code | [modelcontextprotocol](https://github.com/modelcontextprotocol/modelcontextprotocol) | les SDK et la spécification en version suivie | confirmé |
 | officiel | [Claude — Usage d'outils](https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview) | comment un modèle décide d'appeler un outil, et ce que la description d'outil change | intermédiaire |

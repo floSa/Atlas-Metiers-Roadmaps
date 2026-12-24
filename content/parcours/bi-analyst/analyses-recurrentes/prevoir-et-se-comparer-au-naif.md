@@ -37,5 +37,5 @@ flowchart LR
 ## Pour apprendre
 
 - [Engineering Statistics Handbook, séries temporelles — NIST](https://www.itl.nist.gov/div898/handbook/pmc/section4/pmc4.htm) — les modèles classiques et leur évaluation.
-- [A Refresher on Regression Analysis — HBR](https://hbr.org/2015/11/a-refresher-on-regression-analysis) — le rappel court, utile avant de discuter d'une extrapolation.
+- [A Refresher on Regression Analysis — HBR](https://hbr.org/2015/11/a-refresher-on-regression-analysis) *(abonnement ; seul le début est libre)* — le rappel court, utile avant de discuter d'une extrapolation.
 - [Machine Learning Crash Course — Google](https://developers.google.com/machine-learning/crash-course/classification) — pour mesurer ce qu'un vrai modèle prédictif exige.

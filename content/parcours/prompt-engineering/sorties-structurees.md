@@ -53,8 +53,8 @@ Dernier point, contre-intuitif : **contraindre fortement la sortie peut dégrade
 
 ## Pour apprendre
 
-- [Structured Outputs](https://platform.openai.com/docs/guides/structured-outputs) (OpenAI) — la référence sur le mode natif garanti par schéma, avec ses limites documentées.
+- [Structured Outputs](https://developers.openai.com/api/docs/guides/structured-outputs) (OpenAI) — la référence sur le mode natif garanti par schéma, avec ses limites documentées.
 - [Outlines](https://dottxt-ai.github.io/outlines/) — la bibliothèque de génération sous contrainte, et son explication du masquage de logits.
-- [Pydantic — JSON Schema](https://docs.pydantic.dev/latest/concepts/json_schema/) — générer le schéma depuis le modèle plutôt que l'écrire deux fois.
+- [Pydantic — JSON Schema](https://pydantic.dev/docs/validation/latest/concepts/json_schema/) — générer le schéma depuis le modèle plutôt que l'écrire deux fois.
 - [XGrammar](https://github.com/mlc-ai/xgrammar) — le décodage contraint par grammaire côté serveur local, avec les mesures de surcoût.
-- [Tool use](https://docs.claude.com/en/docs/agents-and-tools/tool-use/overview) (Anthropic) — la signature d'outil comme format de sortie, et comment rédiger sa description.
+- [Tool use](https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview) (Anthropic) — la signature d'outil comme format de sortie, et comment rédiger sa description.

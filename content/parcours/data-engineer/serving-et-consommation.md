@@ -55,8 +55,8 @@ La **couche sémantique** est ce qui les tient ensemble : définir « chiffre d'
 
 ## Pour apprendre
 
-- [Introduction to Data Analytics](https://www.coursera.org/learn/introduction-to-data-analytics) — pour comprendre ce que fait de vos tables celui qui les consomme.
+- [Introduction to Data Analytics](https://www.coursera.org/learn/introduction-to-data-analytics) *(cours payant, essai possible)* — pour comprendre ce que fait de vos tables celui qui les consomme.
 - [Looker — plateforme et analytique embarquée](https://cloud.google.com/looker) — la couche sémantique comme produit, à lire pour le concept même si vous n'achetez rien.
 - [Streamlit Docs](https://docs.streamlit.io/) — le chemin le plus court entre une table et une application interne utilisable.
-- [Hightouch Docs](https://hightouch.com/docs) — le reverse ETL expliqué par un de ses outils, avec les contraintes de destination.
-- [Power BI](https://www.microsoft.com/en-us/power-platform/products/power-bi) — l'outil décisionnel le plus répandu en entreprise, dont les limites conditionnent votre modélisation.
+- [Hightouch Docs](https://docs.hightouch.com/getting-started/welcome) — le reverse ETL expliqué par un de ses outils, avec les contraintes de destination.
+- [Power BI](https://www.microsoft.com/en-us/microsoft-fabric/features/power-bi) — l'outil décisionnel le plus répandu en entreprise, dont les limites conditionnent votre modélisation.

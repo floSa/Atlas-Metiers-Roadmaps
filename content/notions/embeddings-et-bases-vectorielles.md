@@ -43,7 +43,7 @@ Nécessaires seulement si le produit a un corpus propre à interroger. Beaucoup 
 ## Pour aller plus loin
 
 - [What are embedding models? Benefits and best practices — Cohere](https://cohere.com/blog/embedding-models) — le cadrage pratique du choix de modèle.
-- [Mastering RAG: How to Select an Embedding Model](https://www.rungalileo.io/blog/mastering-rag-how-to-select-an-embedding-model) — les critères de sélection, comparés.
+- [MTEB: Massive Text Embedding Benchmark](https://huggingface.co/blog/mteb) — ce que mesure le classement public des modèles, et comment le lire avant de tester sur ses propres textes.
 - [Best Open-Source Embedding Models Benchmarked and Ranked](https://supermemory.ai/blog/best-open-source-embedding-models-benchmarked-and-ranked/) — utile quand le modèle doit être hébergé.
 
 ## Appelée par

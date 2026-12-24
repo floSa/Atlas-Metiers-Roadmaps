@@ -42,7 +42,7 @@ La contrainte se présente à l'envers : chez un client, l'accès aux dépôts p
 
 ## Pour aller plus loin
 
-- [Insecure Deserialization — OWASP](https://owasp.org/www-community/vulnerabilities/Insecure_Deserialization) — le mécanisme qui rend un fichier de poids exécutable.
+- [Insecure Deserialization — OWASP](https://community.owasp.org/vulnerabilities/Insecure_Deserialization) — le mécanisme qui rend un fichier de poids exécutable.
 - [MCP Supply Chain Advisory: RCE Vulnerabilities Across the AI Ecosystem — OX Security](https://www.ox.security/blog/mcp-supply-chain-advisory-rce-vulnerabilities-across-the-ai-ecosystem/) — l'analyse de l'incident sur la couche de protocole partagée.
 - [How Hugging Face Was Ethically Hacked](https://www.aiblade.net/p/how-hugging-face-was-ethically-hacked) — un cas réel côté distribution de modèles.
 - [SLSA — niveaux de garantie de la chaîne d'approvisionnement](https://slsa.dev/) — le référentiel de provenance et d'intégrité.

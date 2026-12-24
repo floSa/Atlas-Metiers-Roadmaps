@@ -50,9 +50,9 @@ Les droits d'accès par ligne dans l'outil de restitution sont à la fois une fo
 
 ## Pour aller plus loin
 
-- [OWASP API Security Project (Top 10)](https://owasp.org/www-project-api-security/) — les défaillances d'autorisation y occupent les premières places, mesurées sur des incidents réels.
+- [OWASP API Security Project (Top 10)](https://owasp.org/projects/api-security-project) — les défaillances d'autorisation y occupent les premières places, mesurées sur des incidents réels.
 - [Principle of least privilege — Wikipédia](https://en.wikipedia.org/wiki/Principle_of_least_privilege) — le principe et ses implications d'architecture.
-- [Authorization Specification — MCP](https://modelcontextprotocol.io/specification/2025-11-25/basic/authorization) — la propagation d'identité dans une architecture agentique.
+- [Authorization Specification — MCP](https://modelcontextprotocol.io/specification/latest/basic/authorization) — la propagation d'identité dans une architecture agentique.
 
 ## Appelée par
 

@@ -6,7 +6,7 @@ statut: actif
 appelee-par: [data-analyst, ai-product-builder]
 ---
 
-Outils qui écrivent, modifient ou expliquent du code à partir d'instructions en langage naturel, en disposant du contexte du projet — Claude Code, Cursor, Codex et leurs équivalents.
+Outils qui écrivent, modifient ou expliquent du code à partir d'instructions en langage naturel, en disposant du contexte du projet — Claude Code, Grok Build (ex-Cursor), Codex et leurs équivalents.
 
 ## À quoi ça sert
 

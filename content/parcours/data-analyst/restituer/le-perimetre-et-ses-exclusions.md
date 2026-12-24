@@ -37,5 +37,5 @@ flowchart LR
 ## Pour apprendre
 
 - [Population vs. Sample](https://www.scribbr.com/methodology/population-vs-sample/) — la question à poser en premier, celle qu'on saute en premier.
-- [Great Expectations](https://docs.greatexpectations.io/) — transformer les contrôles de périmètre en rapport lisible par le métier.
+- [Great Expectations](https://docs.greatexpectations.io/docs/home/) — transformer les contrôles de périmètre en rapport lisible par le métier.
 - [What Is Data Lineage?](https://www.ibm.com/think/topics/data-lineage) — le vocabulaire pour répondre à « d'où sortent ces données ».

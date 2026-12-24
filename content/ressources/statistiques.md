@@ -49,8 +49,8 @@ analyse sont ici, pas dans le code.
 | Type | Ressource | Ce qu'elle apporte | Niveau |
 |---|---|---|---|
 | article | [Correlation vs. Causation](https://www.scribbr.com/methodology/correlation-vs-causation/) | à garder sous la main pour les réunions, littéralement | débutant |
-| article | [A Refresher on A/B Testing](https://hbr.org/2017/06/a-refresher-on-ab-testing) | le rappel de protocole à relire avant tout test, y compris le dixième | intermédiaire |
-| article | [A Refresher on Regression Analysis](https://hbr.org/2015/11/a-refresher-on-regression-analysis) | ce qu'un coefficient dit, et surtout ce qu'il ne dit pas | intermédiaire |
+| article | [A Refresher on A/B Testing](https://hbr.org/2017/06/a-refresher-on-ab-testing) *(abonnement ; seul le début est libre)* | le rappel de protocole à relire avant tout test, y compris le dixième | intermédiaire |
+| article | [A Refresher on Regression Analysis](https://hbr.org/2015/11/a-refresher-on-regression-analysis) *(abonnement ; seul le début est libre)* | ce qu'un coefficient dit, et surtout ce qu'il ne dit pas | intermédiaire |
 | livre | [Introduction to Time Series Analysis (NIST)](https://www.itl.nist.gov/div898/handbook/pmc/section4/pmc4.htm) | la décomposition tendance-saisonnalité-résidu, rigoureusement et gratuitement | intermédiaire |
 
 Voir [[notions/analyse-correlation]], [[notions/ab-testing]],

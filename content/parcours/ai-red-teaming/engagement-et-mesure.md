@@ -61,4 +61,4 @@ Tout bouge en permanence : le fournisseur met à jour le modèle sans prévenir,
 - [PyRIT](https://github.com/Azure/PyRIT) — l'orchestration d'attaques et l'évaluation adverse, outillée : le cadre d'exécution et la mesure, pas la construction du corpus.
 - [Promptfoo — red team](https://www.promptfoo.dev/docs/red-team/) — le même besoin côté intégration continue, avec des seuils exploitables en livraison.
 - [Adversarial Testing for Generative AI](https://developers.google.com/machine-learning/guides/adv-testing) — la méthode de construction d'un jeu de test adverse, étape par étape.
-- [Gandalf](https://gandalf.lakera.ai/) et [HackAPrompt](https://www.hackaprompt.com/) — les terrains d'entraînement autorisés, pour la pratique régulière sans laquelle la compétence ne se maintient pas.
+- [Agent Breaker](https://play.lakera.ai/agent-breaker), le successeur de Gandalf, et [HackAPrompt](https://www.hackaprompt.com/) — les terrains d'entraînement autorisés, pour la pratique régulière sans laquelle la compétence ne se maintient pas.

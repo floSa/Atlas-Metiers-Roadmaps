@@ -54,7 +54,7 @@ La mémoire **épisodique** retient ce qui s'est passé — « le 12 mars, l'uti
 ## Pour apprendre
 
 - [Agentic Memory for LLM Agents](https://arxiv.org/abs/2502.12110) — l'état de l'art académique sur l'organisation de la mémoire d'un agent.
-- [Memory Management in AI Agents](https://python.langchain.com/docs/how_to/chatbots_memory/) — la mise en œuvre concrète, court terme et long terme, avec du code.
-- [Short-Term vs Long-Term Memory in AI Agents](https://adasci.org/short-term-vs-long-term-memory-in-ai-agents/) — la distinction posée proprement, sans jargon cognitif inutile.
+- [LangGraph — Memory](https://docs.langchain.com/oss/python/langgraph/add-memory) — la mise en œuvre concrète, court terme et long terme, avec du code.
+- [Short-Term vs Long-Term Memory in AI Agents](https://adasci.org/blog/short-term-vs-long-term-memory-in-ai-agents) — la distinction posée proprement, sans jargon cognitif inutile.
 - [What Is AI Agent Memory?](https://www.ibm.com/think/topics/ai-agent-memory) — un panorama sobre des types de mémoire et de leurs usages.
-- [Evaluating LLMs for Text Summarization](https://insights.sei.cmu.edu/blog/evaluating-llms-for-text-summarization-introduction/) — comment juger un résumé, donc comment juger une compaction.
+- [Evaluating LLMs for Text Summarization](https://www.sei.cmu.edu/blog/evaluating-llms-for-text-summarization-introduction/) — comment juger un résumé, donc comment juger une compaction.

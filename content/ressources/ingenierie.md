@@ -91,7 +91,7 @@ articles décrivent l'enthousiasme de leur auteur.
 | Type | Ressource | Ce qu'elle apporte | Niveau |
 |---|---|---|---|
 | officiel | [Claude Code](https://code.claude.com/docs/en/overview) | assistant en terminal, orienté compréhension d'une base de code existante | intermédiaire |
-| officiel | [Cursor](https://cursor.com/docs) | éditeur augmenté ; la documentation sur l'indexation du dépôt est la partie utile | intermédiaire |
+| officiel | [Grok Build](https://docs.grok.com/build), le nouveau nom de Cursor | éditeur augmenté ; la documentation sur l'indexation du dépôt est la partie utile | intermédiaire |
 | officiel | [GitHub Copilot](https://docs.github.com/en/copilot) | complétion intégrée, et les réglages d'entreprise qui décident de ce qui sort du réseau | débutant |
 | officiel | [v0](https://v0.app/docs) | génération d'interface à partir d'une description | débutant |
 | officiel | [Lovable](https://docs.lovable.dev/introduction/welcome) | génération d'application complète, prototype compris | débutant |

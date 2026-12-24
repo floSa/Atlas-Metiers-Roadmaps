@@ -41,6 +41,6 @@ flowchart TD
 ## Pour apprendre
 
 - [Claude Code](https://code.claude.com/docs/en/overview) et sa [roadmap dédiée](https://roadmap.sh/claude-code) — la catégorie assistant en terminal, documentée de bout en bout.
-- [Codex](https://developers.openai.com/codex) et [Gemini CLI](https://geminicli.com/docs/) — les deux autres représentants de la même case, utiles pour voir ce qui est commun à la catégorie.
-- [Cursor](https://cursor.com/docs) — l'éditeur augmenté le plus répandu.
+- [Codex](https://learn.chatgpt.com/docs) et [Gemini CLI](https://geminicli.com/docs/) — les deux autres représentants de la même case, utiles pour voir ce qui est commun à la catégorie.
+- [Grok Build](https://docs.grok.com/build), le nouveau nom de Cursor depuis décembre 2026 — l'éditeur de code avec agent intégré.
 - [GitHub Copilot](https://docs.github.com/en/copilot) — la complétion en ligne, et la limite de ce qu'elle sait faire.

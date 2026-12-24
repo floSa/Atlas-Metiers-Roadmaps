@@ -44,7 +44,7 @@ C'est une source de données comme une autre, avec ses défauts propres : évén
 
 - [What is a Funnel Chart? — Atlassian](https://www.atlassian.com/data/charts/funnel-chart-complete-guide) — l'entonnoir, sa construction et ses lectures fautives.
 - [A software engineer's guide to A/B testing — PostHog](https://posthog.com/product-engineers/ab-testing-guide-for-engineers) — le lien entre instrumentation et expérimentation.
-- [Understanding Cohort Analysis](https://hevodata.com/learn/understanding-cohort-analysis-a-guide/) — la lecture de la rétention, qui est l'usage principal de ces données.
+- [3 Ways to Use Cohort Analysis](https://amplitude.com/blog/cohort-analysis) — la rétention, puis ce que les cohortes disent d'autre.
 
 ## Appelée par
 

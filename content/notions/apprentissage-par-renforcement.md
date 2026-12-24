@@ -43,7 +43,7 @@ La fonction de récompense est la surface à tester. Le reward hacking est un mo
 
 ## Pour aller plus loin
 
-- [What is reinforcement learning? — IBM](https://www.ibm.com/topics/reinforcement-learning) — le cadrage conceptuel, sans formalisme.
+- [What is reinforcement learning? — IBM](https://www.ibm.com/think/topics/reinforcement-learning) — le cadrage conceptuel, sans formalisme.
 - [Deep Reinforcement Learning Course — Hugging Face](https://huggingface.co/learn/deep-rl-course/unit0/introduction) — le cours pratique de référence, gratuit.
 - [Diverse and Effective Red Teaming with Auto-generated Rewards and Multi-step RL](https://arxiv.org/html/2412.18693v1) — l'usage du renforcement pour générer des attaques, côté sécurité.
 

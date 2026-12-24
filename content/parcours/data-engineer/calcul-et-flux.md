@@ -58,7 +58,7 @@ Dans un journal, la partition est à la fois l'unité d'ordre et l'unité de par
 
 - [Apache Spark — Documentation](https://spark.apache.org/documentation.html) — en particulier la section sur l'optimisation des performances, meilleure que la plupart des tutoriels.
 - [DuckDB Documentation](https://duckdb.org/docs/) — pour éprouver en une heure ce qu'une seule machine fait aujourd'hui.
-- [Polars — User guide](https://docs.pola.rs/) — l'exécution paresseuse côté DataFrame, et la migration depuis pandas.
+- [Polars — User guide](https://docs.polars.io/) — l'exécution paresseuse côté DataFrame, et la migration depuis pandas.
 - [Apache Kafka Quickstart](https://kafka.apache.org/quickstart) — topics, partitions, groupes de consommateurs, éprouvés en local.
 - [What is Apache Kafka?](https://aws.amazon.com/what-is/apache-kafka/) — la mise au point de vocabulaire avant la documentation officielle.
-- [RabbitMQ Tutorials](https://www.rabbitmq.com/getstarted.html) — l'autre modèle, celui des files et du routage, à connaître pour ne pas l'employer à la place du premier.
+- [RabbitMQ Tutorials](https://www.rabbitmq.com/tutorials) — l'autre modèle, celui des files et du routage, à connaître pour ne pas l'employer à la place du premier.

@@ -47,7 +47,7 @@ Dès qu'une sortie de modèle atteint un interpréteur — SQL, shell, gabarit, 
 
 ## Pour aller plus loin
 
-- [OWASP API Security Project (Top 10)](https://owasp.org/www-project-api-security/) — la liste des défaillances réelles, classées par fréquence.
+- [OWASP API Security Project (Top 10)](https://owasp.org/projects/api-security-project) — la liste des défaillances réelles, classées par fréquence.
 - [What is a REST API? — Red Hat](https://www.redhat.com/en/topics/api/what-is-a-rest-api) — les principes, sans dogmatisme.
 - [Roadmap API Design](https://roadmap.sh/api-design) — le parcours amont dédié, si le sujet doit être couvert en profondeur.
 

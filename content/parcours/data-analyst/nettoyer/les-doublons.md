@@ -40,5 +40,5 @@ flowchart TD
 
 - [SQL Window Functions](https://www.thoughtspot.com/sql-tutorial/sql-window-functions) — le fenêtrage est l'outil qui permet de garder une ligne par clé selon une règle explicite.
 - [pandas — Fusion et jointure](https://pandas.pydata.org/docs/user_guide/merging.html) — les options de validation de cardinalité, qui échouent bruyamment plutôt que de multiplier les lignes.
-- [Pandera](https://pandera.readthedocs.io/) — l'unicité déclarée comme contrainte, vérifiée à chaque exécution.
+- [Pandera](https://pandera.readthedocs.io/en/stable/) — l'unicité déclarée comme contrainte, vérifiée à chaque exécution.
 - [OpenRefine](https://openrefine.org/) — le regroupement de valeurs proches, pour les quasi-doublons de libellés saisis à la main.

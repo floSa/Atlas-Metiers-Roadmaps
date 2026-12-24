@@ -35,5 +35,5 @@ flowchart LR
 ## Pour apprendre
 
 - [Documentation Airflow](https://airflow.apache.org/docs) — rattrapage, exécutions datées et reprise, expliqués par l'ordonnanceur de référence.
-- [Documentation Prefect](https://docs.prefect.io/v3/get-started) — le même problème avec un modèle d'exécution plus souple, utile en comparaison.
+- [Documentation Prefect](https://www.prefect.io/docs/v3/get-started) — le même problème avec un modèle d'exécution plus souple, utile en comparaison.
 - [Documentation dbt](https://docs.getdbt.com/docs/build/documentation) — les matérialisations incrémentales et ce qu'elles supposent du modèle.

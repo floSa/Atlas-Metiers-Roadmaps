@@ -40,4 +40,4 @@ flowchart LR
 - [pandas — Documentation](https://pandas.pydata.org/docs/) — le guide utilisateur vaut mieux que la plupart des tutoriels qui le paraphrasent.
 - [dplyr](https://dplyr.tidyverse.org/) — la grammaire de manipulation côté R, à lire même si l'on code en Python.
 - [NumPy — Documentation](https://numpy.org/doc/stable/) — ce sur quoi tout repose ; comprendre la diffusion évite des boucles inutiles.
-- [Polars — Guide utilisateur](https://docs.pola.rs/) — le modèle d'expressions et l'exécution différée, qui rendent l'enchaînement à la fois lisible et rapide.
+- [Polars — Guide utilisateur](https://docs.polars.io/) — le modèle d'expressions et l'exécution différée, qui rendent l'enchaînement à la fois lisible et rapide.

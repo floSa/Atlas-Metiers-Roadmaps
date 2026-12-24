@@ -48,4 +48,4 @@ flowchart TD
 - [Towards A Rigorous Science of Interpretable Machine Learning](https://arxiv.org/abs/1702.08608) — l'article qui pose le problème de fond : que veut dire « expliquer » et pour qui.
 - [Documentation SHAP](https://shap.readthedocs.io/en/latest/) — l'implémentation de référence, avec les précautions d'usage sur variables corrélées.
 - [Speech and Language Processing](https://web.stanford.edu/~jurafsky/slp3/) — Jurafsky et Martin, libre en ligne, la référence du domaine tenue à jour.
-- [Hugging Face NLP Course](https://huggingface.co/learn/nlp-course/chapter1/1) — le parcours pratique, de la tokenisation à l'affinage d'un modèle à attention.
+- [Hugging Face NLP Course](https://huggingface.co/learn/llm-course/chapter1/1) — le parcours pratique, de la tokenisation à l'affinage d'un modèle à attention.

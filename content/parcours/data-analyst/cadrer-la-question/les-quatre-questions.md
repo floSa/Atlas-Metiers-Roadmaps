@@ -41,6 +41,6 @@ flowchart TD
 
 ## Pour apprendre
 
-- [What is Data Analytics?](https://www.ibm.com/think/topics/data-analytics) — la présentation des quatre types, correcte sur les définitions et sobre sur le reste.
-- [Requirements Gathering in Business Analysis](https://www.coursera.org/learn/requirements-gathering-in-business-analysis) — accessible en audit libre : la discipline de recueil, applicable telle quelle à une demande d'analyse.
+- [What is Data Analytics?](https://aws.amazon.com/what-is/data-analytics/) — la présentation des quatre types, correcte sur les définitions et sobre sur le reste.
+- [Requirements Gathering in Business Analysis](https://www.coursera.org/learn/requirements-gathering-in-business-analysis) *(cours payant, essai possible)* — accessible en audit libre : la discipline de recueil, applicable telle quelle à une demande d'analyse.
 - [Population vs. Sample](https://www.scribbr.com/methodology/population-vs-sample/) — la question à poser en premier, et celle qu'on saute en premier.

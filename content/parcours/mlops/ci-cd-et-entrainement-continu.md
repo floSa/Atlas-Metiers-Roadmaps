@@ -65,4 +65,4 @@ L'enchaînement complet, dans l'ordre : contrôle de style et tests unitaires, c
 - [CML — Get Started](https://cml.dev/doc/start) — publier métriques et courbes directement dans la demande de fusion.
 - [GitHub Actions Documentation](https://docs.github.com/en/actions) — la chaîne de livraison et ses exécuteurs auto-hébergés pour le GPU.
 - [GitLab CI/CD Examples](https://docs.gitlab.com/ee/ci/examples/) — l'équivalent en environnement auto-hébergé, registre d'images inclus.
-- [MLOps: Continuous delivery and automation pipelines in machine learning](https://cloud.google.com/architecture/mlops-continuous-delivery-and-automation-pipelines-in-machine-learning) — l'article d'où vient l'échelle de maturité 0/1/2.
+- [MLOps: Continuous delivery and automation pipelines in machine learning](https://docs.cloud.google.com/architecture/mlops-continuous-delivery-and-automation-pipelines-in-machine-learning?hl=fr) — l'article d'où vient l'échelle de maturité 0/1/2.

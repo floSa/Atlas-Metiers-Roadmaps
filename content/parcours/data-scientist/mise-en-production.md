@@ -54,8 +54,8 @@ flowchart TD
 ## Pour apprendre
 
 - [MLOps Principles](https://ml-ops.org/) — la synthèse libre la plus claire sur les pratiques, avec une carte des outils par fonction.
-- [Practitioners guide to MLOps](https://cloud.google.com/architecture/mlops-continuous-delivery-and-automation-pipelines-in-machine-learning) — le document de référence sur les niveaux de maturité et l'automatisation progressive.
+- [Practitioners guide to MLOps](https://docs.cloud.google.com/architecture/mlops-continuous-delivery-and-automation-pipelines-in-machine-learning?hl=fr) — le document de référence sur les niveaux de maturité et l'automatisation progressive.
 - [CS 329S — Machine Learning Systems Design](https://stanford-cs329s.github.io/) — les notes de cours sur le service, la surveillance et la dérive.
 - [Documentation MLflow](https://mlflow.org/docs/latest/index.html) — suivi d'expériences, registre de modèles et empaquetage, suffisant dans la majorité des cas.
-- [Documentation Evidently](https://docs.evidentlyai.com/) — la détection de dérive de données et de qualité de prédiction, avec les tests correspondants.
+- [Documentation Evidently](https://docs.evidentlyai.com/introduction) — la détection de dérive de données et de qualité de prédiction, avec les tests correspondants.
 - [Le texte de l'AI Act européen](https://artificialintelligenceact.eu/) — l'explorateur libre, pour situer les obligations qui s'appliquent à un système donné.

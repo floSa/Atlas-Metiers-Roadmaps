@@ -40,5 +40,5 @@ flowchart TD
 
 ## Pour apprendre
 
-- [GitHub — prise en main](https://docs.github.com/en/get-started/quickstart) et [GitLab — documentation](https://docs.gitlab.com/) — les deux plateformes, à lire côté revue et protection de branche plus que côté commandes.
+- [GitHub — prise en main](https://docs.github.com/en/get-started/start-your-journey) et [GitLab — documentation](https://docs.gitlab.com/) — les deux plateformes, à lire côté revue et protection de branche plus que côté commandes.
 - [Roadmap git-github](https://roadmap.sh/git-github) — la carte du sujet quand le travail à plusieurs commence réellement.

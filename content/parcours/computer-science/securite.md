@@ -54,7 +54,7 @@ L'**OWASP Top 10** reste la liste de contrôle minimale avant d'exposer quoi que
 
 ## Pour apprendre
 
-- [OWASP Top 10](https://owasp.org/www-project-top-ten/) et [OWASP Top 10 for LLM Applications](https://genai.owasp.org/llm-top-10/) — les deux listes de contrôle de revue, à parcourir avant toute mise en ligne.
+- [OWASP Top 10](https://owasp.org/projects/top-ten) et [OWASP Top 10 for LLM Applications](https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/) — les deux listes de contrôle de revue, à parcourir avant toute mise en ligne.
 - [OWASP Cheat Sheet Series](https://cheatsheetseries.owasp.org/) — la réponse concrète par sujet : stockage de mots de passe, gestion de session, journalisation.
 - [Crypto 101](https://www.crypto101.io/) — le manuel libre qui explique symétrique, asymétrique et signatures sans prérequis mathématique.
 - [Cryptographic Right Answers](https://www.latacora.com/blog/2018/04/03/cryptographic-right-answers/), Latacora — quoi utiliser, en une ligne par besoin ; la page à suivre plutôt qu'à discuter.

@@ -39,4 +39,4 @@ flowchart TD
 - [scikit-learn — Imputation](https://scikit-learn.org/stable/modules/impute.html) — les méthodes disponibles et, surtout, ce que chacune suppose du mécanisme d'absence.
 - [NIST/SEMATECH e-Handbook](https://www.itl.nist.gov/div898/handbook/) — rigoureux et gratuit sur la préparation des données de mesure.
 - [tidyr](https://tidyr.tidyverse.org/) — la mise en forme et le traitement des vides côté R, avec une logique explicite.
-- [Pandera](https://pandera.readthedocs.io/) — transformer le constat de complétude en contrôle exécutable qui échoue quand la source change.
+- [Pandera](https://pandera.readthedocs.io/en/stable/) — transformer le constat de complétude en contrôle exécutable qui échoue quand la source change.

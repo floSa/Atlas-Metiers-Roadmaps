@@ -36,5 +36,5 @@ flowchart LR
 ## Pour apprendre
 
 - [Documentation Airflow](https://airflow.apache.org/docs) — les notions de fenêtre d'exécution, de rattrapage et de reprise, même si l'outil retenu est un autre.
-- [Documentation Prefect](https://docs.prefect.io/v3/get-started) — la même famille de problèmes abordée avec un modèle d'exécution différent, utile en comparaison.
+- [Documentation Prefect](https://www.prefect.io/docs/v3/get-started) — la même famille de problèmes abordée avec un modèle d'exécution différent, utile en comparaison.
 - [Apache Parquet](https://parquet.apache.org/) — le format dans lequel une zone d'atterrissage se conserve sans se périmer.

@@ -37,7 +37,7 @@ flowchart TD
 
 ## Pour apprendre
 
-- [A Refresher on Regression Analysis](https://hbr.org/2015/11/a-refresher-on-regression-analysis) — ce qu'un coefficient dit, et surtout ce qu'il ne dit pas.
+- [A Refresher on Regression Analysis](https://hbr.org/2015/11/a-refresher-on-regression-analysis) *(abonnement ; seul le début est libre)* — ce qu'un coefficient dit, et surtout ce qu'il ne dit pas.
 - [statsmodels](https://www.statsmodels.org/stable/index.html) — la bibliothèque qui rend les diagnostics et les intervalles de confiance directement lisibles, contrairement aux outils orientés prédiction.
 - [Common statistical tests are linear models](https://lindeloev.github.io/tests-as-linear/) — comprendre que la plupart des tests classiques sont des régressions simplifie tout le reste.
 - [The Effect](https://theeffectbook.net/) — ce qu'un contrôle par variable permet réellement de conclure, et dans quelles conditions.

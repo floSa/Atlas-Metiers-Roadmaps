@@ -58,8 +58,7 @@ Cela dit, un magasin de features est une infrastructure de plus à exploiter. Su
 
 ## Pour apprendre
 
-- [What is a Feature Store](https://www.snowflake.com/guides/what-feature-store-machine-learning/) — la définition et le problème que ça résout, correction temporelle comprise.
 - [Feast — Documentation](https://docs.feast.dev/) — le magasin de features libre de référence, à installer pour comprendre le service en ligne.
 - [How to Build Data Pipelines for Machine Learning](https://towardsdatascience.com/how-to-build-data-pipelines-for-machine-learning-b97bbef050a5/) — la chaîne complète, vue depuis le modèle.
-- [Data Ingestion Patterns](https://docs.aws.amazon.com/whitepapers/latest/aws-cloud-data-ingestion-patterns-practices/data-ingestion-patterns.html) — le catalogue des schémas d'ingestion et leurs garanties.
+- [What is Data Ingestion?](https://aws.amazon.com/what-is/data-ingestion/) — lot, flux et hybride : les trois schémas et ce qu'ils coûtent.
 - [Apache Kafka Quickstart](https://kafka.apache.org/quickstart) — pour éprouver ce qu'un flux d'événements impose aux features temps réel.

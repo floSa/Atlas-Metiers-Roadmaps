@@ -37,6 +37,6 @@ flowchart TD
 
 ## Pour apprendre
 
-- [Lovable](https://docs.lovable.dev/introduction/welcome), [Bolt](https://support.bolt.new/) et [Replit](https://docs.replit.com/getting-started/intro-replit) — les trois générateurs d'application les plus utilisés ; lire la page sur l'export du code avant le reste.
+- [Lovable](https://docs.lovable.dev/introduction/welcome), [Bolt](https://support.bolt.new/) et [Replit](https://docs.replit.com/welcome) — les trois générateurs d'application les plus utilisés ; lire la page sur l'export du code avant le reste.
 - [v0](https://v0.app/docs) — le représentant de la catégorie générateur d'interface, à comparer avec les précédents pour sentir la différence d'usage.
 - [Roadmap vibe-coding](https://roadmap.sh/vibe-coding) — le versant pratique du sujet, utile pour la mécanique d'itération sur un prototype.

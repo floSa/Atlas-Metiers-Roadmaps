@@ -41,7 +41,7 @@ Le premier choix, et souvent le dernier : elle donne des coefficients qu'on peut
 
 ## Pour aller plus loin
 
-- [Everything you need to know about Logistic Regression](https://www.spiceworks.com/tech/artificial-intelligence/articles/what-is-logistic-regression/) — le cadrage complet, sans formalisme lourd.
+- [Everything you need to know about Logistic Regression](https://www.spiceworks.com/soft-tech/what-is-logistic-regression/) — le cadrage complet, sans formalisme lourd.
 - [Linear Models — scikit-learn](https://scikit-learn.org/stable/modules/linear_model.html) — l'implémentation, y compris la régularisation.
 - [What is a Confusion Matrix in Machine Learning?](https://www.datacamp.com/tutorial/what-is-a-confusion-matrix-in-machine-learning) — pour choisir le seuil en connaissance de cause.
 

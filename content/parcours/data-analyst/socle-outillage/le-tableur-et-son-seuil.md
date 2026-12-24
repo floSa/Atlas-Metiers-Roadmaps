@@ -39,7 +39,7 @@ flowchart LR
 
 ## Pour apprendre
 
-- [Fonctions Excel par ordre alphabétique](https://support.microsoft.com/fr-fr/office/fonctions-excel-par-ordre-alphab%C3%A9tique-b3944572-255d-4efb-bb96-c6d90033e188) — la référence officielle, à consulter plutôt qu'à apprendre par cœur.
+- [Fonctions Excel par ordre alphabétique](https://support.microsoft.com/fr-fr/excel/excel-functions-alphabetical) — la référence officielle, à consulter plutôt qu'à apprendre par cœur.
 - [Documentation Power Query](https://learn.microsoft.com/fr-fr/power-query/) — le moteur de transformation rejouable : la seule façon de rester dans le tableur sans perdre la trace des étapes.
-- [Python dans Excel](https://support.microsoft.com/fr-fr/office/prise-en-main-de-python-dans-excel-a33fbcbe-065b-41d3-82cf-23d05397f53d) — ce qui repousse le seuil, et ses limites de calcul et de confidentialité.
-- [LibreOffice Calc — Documentation](https://documentation.libreoffice.org/en/english-documentation/calc/) — l'équivalent libre, utile quand le poste de travail n'est pas sous licence.
+- [Python dans Excel](https://support.microsoft.com/fr-fr/excel/python/get-started-with-python-in-excel) — ce qui repousse le seuil, et ses limites de calcul et de confidentialité.
+- [LibreOffice Calc — Documentation](https://books.libreoffice.org/en/) — l'équivalent libre, utile quand le poste de travail n'est pas sous licence.

@@ -39,7 +39,7 @@ flowchart TD
 
 ## Pour apprendre
 
-- [A Refresher on A/B Testing](https://hbr.org/2017/06/a-refresher-on-ab-testing) — le rappel de protocole à relire avant chaque test, y compris le dixième.
+- [A Refresher on A/B Testing](https://hbr.org/2017/06/a-refresher-on-ab-testing) *(abonnement ; seul le début est libre)* — le rappel de protocole à relire avant chaque test, y compris le dixième.
 - [Causal Inference: The Mixtape](https://mixtape.scunning.com/) — la comparaison avant-après avec groupe témoin, expliquée avec le code.
 - [The Effect](https://theeffectbook.net/) — la gradation complète des solutions de repli, écrite pour des praticiens.
 - [Statistics Done Wrong](https://www.statisticsdonewrong.com/) — les façons ordinaires de rater un protocole, sans mauvaise foi.

@@ -42,4 +42,4 @@ flowchart TD
 - [dbt Learn — catalogue de cours](https://learn.getdbt.com/catalog) — les parcours gratuits, à faire dans l'ordre sur un projet réel.
 - [Documentation DuckDB](https://duckdb.org/docs/) — le moteur qui rend la démonstration possible en local, sans compte ni facture.
 - [Metabase — dépôt](https://github.com/metabase/metabase) et [Superset — dépôt](https://github.com/apache/superset) — les déployer soi-même est le meilleur cours sur le fonctionnement d'un outil décisionnel.
-- [15 Rules for Negotiating a Job Offer — HBR](https://hbr.org/2014/04/15-rules-for-negotiating-a-job-offer) — la préparation de la négociation, avec des exemples chiffrés en main.
+- [15 Rules for Negotiating a Job Offer — HBR](https://hbr.org/2014/04/15-rules-for-negotiating-a-job-offer) *(abonnement ; seul le début est libre)* — la préparation de la négociation, avec des exemples chiffrés en main.

@@ -39,5 +39,5 @@ flowchart TD
 ## Pour apprendre
 
 - [Statistics Done Wrong](https://www.statisticsdonewrong.com/) — Alex Reinhart, libre en ligne : le chapitre sur les comparaisons multiples est le plus clair qui existe.
-- [Hack Your Way To Scientific Glory](https://projects.fivethirtyeight.com/p-hacking/) — le simulateur interactif : cinq minutes pour comprendre viscéralement le problème.
-- [A Refresher on A/B Testing](https://hbr.org/2017/06/a-refresher-on-ab-testing) — la partie sur l'arrêt anticipé, à relire avant chaque test.
+- [Hack Your Way To Scientific Glory](https://web.archive.org/web/20240119223724/https://projects.fivethirtyeight.com/p-hacking/) — le simulateur interactif : cinq minutes pour comprendre viscéralement le problème.
+- [A Refresher on A/B Testing](https://hbr.org/2017/06/a-refresher-on-ab-testing) *(abonnement ; seul le début est libre)* — la partie sur l'arrêt anticipé, à relire avant chaque test.

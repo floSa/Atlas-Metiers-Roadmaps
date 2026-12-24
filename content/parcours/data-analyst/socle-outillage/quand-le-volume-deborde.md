@@ -36,6 +36,6 @@ flowchart TD
 ## Pour apprendre
 
 - [DuckDB — Documentation](https://duckdb.org/docs/) — l'analytique en colonnes sur un poste de travail : la réponse à la plupart des « il faut un cluster ».
-- [Polars — Guide utilisateur](https://docs.pola.rs/) — l'exécution différée et le modèle d'expressions, qui permettent de traiter plus gros que la mémoire.
+- [Polars — Guide utilisateur](https://docs.polars.io/) — l'exécution différée et le modèle d'expressions, qui permettent de traiter plus gros que la mémoire.
 - [Apache Parquet](https://parquet.apache.org/) — comprendre pourquoi le format colonne est rapide change les choix en amont.
 - [Apache Spark](https://spark.apache.org/documentation.html) — la référence du traitement distribué, à ouvrir seulement quand le volume l'impose réellement.

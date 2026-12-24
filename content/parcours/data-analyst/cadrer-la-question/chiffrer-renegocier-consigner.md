@@ -38,5 +38,5 @@ flowchart LR
 ## Pour apprendre
 
 - [Project management triangle](https://asana.com/resources/project-management-triangle) — le vocabulaire de l'arbitrage délai-périmètre-qualité, utile pour rendre la renégociation impersonnelle.
-- [15 Rules for Negotiating a Job Offer](https://hbr.org/2014/04/15-rules-for-negotiating-a-job-offer) — écrit pour l'embauche, mais la mécanique de négociation décrite s'applique à toute demande interne.
+- [15 Rules for Negotiating a Job Offer](https://hbr.org/2014/04/15-rules-for-negotiating-a-job-offer) *(abonnement ; seul le début est libre)* — écrit pour l'embauche, mais la mécanique de négociation décrite s'applique à toute demande interne.
 - [Requirements Gathering in Software Engineering](https://www.jamasoftware.com/requirements-management-guide/requirements-gathering-and-management-processes/what-is-requirements-gathering/) — la partie sur la traçabilité des exigences est celle qui manque le plus aux analystes.

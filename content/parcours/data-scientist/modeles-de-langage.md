@@ -59,6 +59,6 @@ flowchart TD
 ## Pour apprendre
 
 - [Hugging Face LLM Course](https://huggingface.co/learn/llm-course/chapter1/1) — le parcours libre le plus complet, du jeton à l'affinage, avec carnets exécutables.
-- [Hugging Face NLP Course](https://huggingface.co/learn/nlp-course/chapter1/1) — la partie classique, encore utile pour les tâches d'extraction et de classification qui n'exigent pas un grand modèle.
+- [Hugging Face NLP Course](https://huggingface.co/learn/llm-course/chapter1/1) — la partie classique, encore utile pour les tâches d'extraction et de classification qui n'exigent pas un grand modèle.
 - [A Gentle Introduction to Conformal Prediction](https://arxiv.org/abs/2107.07511) — comment livrer une incertitude avec garantie de couverture, applicable aux sorties d'un système génératif.
 - [Rules of Machine Learning](https://developers.google.com/machine-learning/guides/rules-of-ml) — toujours valable ici : la première règle reste de vérifier qu'un système sans apprentissage ne suffirait pas.

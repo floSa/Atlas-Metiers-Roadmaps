@@ -40,7 +40,7 @@ Le BI Analyst est rarement celui qui conçoit le test, souvent celui qui produit
 
 ## Pour aller plus loin
 
-- [A Refresher on A/B Testing — Harvard Business Review](https://hbr.org/2017/06/a-refresher-on-ab-testing) — le cadrage décisionnel, court et solide.
+- [A Refresher on A/B Testing — Harvard Business Review](https://hbr.org/2017/06/a-refresher-on-ab-testing) *(abonnement ; seul le début est libre)* — le cadrage décisionnel, court et solide.
 - [A software engineer's guide to A/B testing — PostHog](https://posthog.com/product-engineers/ab-testing-guide-for-engineers) — le versant implémentation, avec les pièges d'affectation.
 - [A/B testing — Wikipédia](https://en.wikipedia.org/wiki/A/B_testing) — les variantes et les références académiques.
 

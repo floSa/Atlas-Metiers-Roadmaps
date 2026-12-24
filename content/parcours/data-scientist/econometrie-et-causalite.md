@@ -47,7 +47,7 @@ flowchart TD
 
 ## Pour apprendre
 
-- [Forecasting: Principles and Practice](https://otexts.com/fpp3/) — la référence libre sur les séries temporelles ; le chapitre sur la [validation croisée temporelle](https://otexts.com/fpp3/tscv.html) devrait être lu avant tout backtest.
+- [Forecasting: Principles and Practice](https://otexts.com/fpp3/) — la référence libre sur les séries temporelles ; le chapitre sur la [validation croisée temporelle](https://otexts.com/fpp3/toolbox.html#sec-tscv) devrait être lu avant tout backtest.
 - [Causal Inference: The Mixtape](https://mixtape.scunning.com/) — l'inférence causale appliquée, libre en ligne, avec code R, Stata et Python.
 - [Applied Causal Inference Powered by ML and AI](https://causalml-book.org/) — le pont explicite entre économétrie et apprentissage automatique, PDF libre.
 - [Introduction to Econometrics with R](https://www.econometrics-with-r.org/) — le manuel libre qui couvre moindres carrés, panel, instruments et séries avec le code correspondant.

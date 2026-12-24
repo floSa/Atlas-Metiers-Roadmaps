@@ -56,5 +56,5 @@ Les outils de codage assisté, eux, sont le meilleur terrain d'observation des a
 - [OpenAI — Vision](https://developers.openai.com/api/docs/guides/images-vision) — ce qu'un modèle de vision accepte en entrée et ce que la fidélité d'image change.
 - [Hugging Face — Un monde multimodal](https://huggingface.co/learn/computer-vision-course/en/unit4/multimodal-models/a_multimodal_world) — le cours gratuit sur les modèles multimodaux, sans cadre propriétaire.
 - [Whisper](https://github.com/openai/whisper) — le dépôt du modèle de transcription de référence, exécutable en local.
-- [LlamaIndex — Multimodal](https://docs.llamaindex.ai/en/stable/use_cases/multimodal/) — les chargeurs de documents et le stockage d'images associées aux fragments.
+- [LlamaIndex — Multimodal](https://developers.llamaindex.ai/python/framework/use_cases/multimodal/) — les chargeurs de documents et le stockage d'images associées aux fragments.
 - [Claude Code in Action](https://anthropic.skilljar.com/claude-code-in-action) — un cours gratuit sur un agent de code, utile autant pour l'outil que pour le motif.

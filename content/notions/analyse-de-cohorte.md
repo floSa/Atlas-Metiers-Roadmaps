@@ -43,7 +43,7 @@ L'usage est diagnostique et ponctuel : c'est l'outil à sortir dès qu'un indica
 ## Pour aller plus loin
 
 - [Cohort analysis — Wikipédia](https://en.wikipedia.org/wiki/Cohort_analysis) — la définition et les variantes.
-- [Understanding Cohort Analysis: A Comprehensive Guide](https://hevodata.com/learn/understanding-cohort-analysis-a-guide/) — la mise en œuvre, avec les formes de tableau.
+- [3 Ways to Use Cohort Analysis](https://amplitude.com/blog/cohort-analysis) — trois usages concrets, au-delà de la rétention.
 - [What is a Funnel Chart? — Atlassian](https://www.atlassian.com/data/charts/funnel-chart-complete-guide) — la restitution complémentaire, quand la question porte sur les étapes plutôt que sur le temps.
 
 ## Appelée par

@@ -41,5 +41,5 @@ flowchart TD
 ## Pour apprendre
 
 - [Requirements Gathering and Management — Jama](https://www.jamasoftware.com/requirements-management-guide/requirements-gathering-and-management-processes/what-is-requirements-gathering/) — la mécanique du recueil, transposable telle quelle à une définition de mesure.
-- [Requirements Gathering in Business Analysis — Coursera](https://www.coursera.org/learn/requirements-gathering-in-business-analysis) — cours gratuit à l'audit, centré sur l'entretien et la reformulation.
+- [Requirements Gathering in Business Analysis — Coursera](https://www.coursera.org/learn/requirements-gathering-in-business-analysis) *(cours payant, essai possible)* — cours gratuit à l'audit, centré sur l'entretien et la reformulation.
 - [Stakeholder Management Guide](https://simplystakeholders.com/resources/guides/stakeholder-management/) — la cartographie influence/intérêt, à faire avant d'arbitrer une définition.

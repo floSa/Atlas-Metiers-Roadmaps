@@ -61,6 +61,6 @@ Privilégier les tâches **vérifiables par programme** : le test passe, le chif
 - [Langfuse](https://langfuse.com/docs) — traces, coûts et jeux d'évaluation, libre et auto-hébergeable : le choix par défaut quand les données ne sortent pas.
 - [DeepEval](https://www.deepeval.com/) — l'évaluation écrite comme des tests, intégrable dans pytest et donc en intégration continue.
 - [Ragas](https://docs.ragas.io/en/stable/) — les métriques de récupération, à brancher sur la partie RAG d'un agent.
-- [LangSmith Documentation](https://docs.smith.langchain.com/) — jeux de données, exécutions et traces liés dans un même outil.
+- [LangSmith Documentation](https://docs.langchain.com/langsmith/observability) — jeux de données, exécutions et traces liés dans un même outil.
 - [openllmetry](https://www.traceloop.com/blog/openllmetry) — l'instrumentation OpenTelemetry des appels LLM, pour éviter le silo d'observabilité.
 - [deepeval](https://github.com/confident-ai/deepeval) — le dépôt, pour lire comment les métriques sont réellement calculées.

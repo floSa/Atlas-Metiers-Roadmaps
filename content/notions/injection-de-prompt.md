@@ -55,8 +55,8 @@ C'est le cœur du métier. L'angle du testeur porte moins sur la formulation que
 
 ## Pour aller plus loin
 
-- [Prompt Injection & the Rise of Prompt Attacks — Lakera](https://www.lakera.ai/blog/guide-to-prompt-injection) — panorama d'entrée, avec des exemples concrets.
-- [Mitigating Prompt Injection Attacks — NCC Group](https://research.nccgroup.com/2023/12/01/mitigating-prompt-injection-attacks/) — les défenses passées au crible, avec leurs limites.
+- [OWASP LLM01 — Prompt Injection](https://genai.owasp.org/llmrisk/llm01-prompt-injection/) — la fiche de référence, avec scénarios et atténuations.
+- [Prompt injection, la série de Simon Willison](https://simonwillison.net/series/prompt-injection/) — les défenses passées au crible, avec leurs limites.
 - [How to Prevent Indirect Prompt Injection Attacks](https://www.cobalt.io/blog/how-to-prevent-indirect-prompt-injection-attacks) — la forme indirecte, celle qui compte en entreprise.
 - [Mitigate jailbreaks and prompt injections — Anthropic](https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/mitigate-jailbreaks) — les recommandations côté fournisseur.
 

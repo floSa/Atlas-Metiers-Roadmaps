@@ -53,4 +53,4 @@ Ce qu'une technique met en défaut décide de ce qu'on fait du résultat. Si ell
 - [SoK: Prompt Hacking of LLMs](https://arxiv.org/abs/2410.13901) — la taxonomie systématique du domaine, à lire une fois pour ranger toutes les techniques rencontrées ensuite.
 - [Jailbroken: How Does LLM Safety Training Fail?](https://arxiv.org/abs/2307.02483) — l'article qui explique pourquoi l'alignement échoue, plutôt que de lister des contournements.
 - [Prompt Hacking Defensive Measures](https://learnprompting.org/docs/prompt_hacking/defensive_measures/introduction) — le pendant défensif, structuré par contre-mesure : la check-list de ce qu'on vérifie chez le client.
-- [Gandalf](https://gandalf.lakera.ai/) et [HackAPrompt](https://www.hackaprompt.com/) — environnements d'entraînement autorisés, cibles conçues pour être attaquées, résultats vérifiables.
+- [Agent Breaker](https://play.lakera.ai/agent-breaker), le successeur de Gandalf, et [HackAPrompt](https://www.hackaprompt.com/) — environnements d'entraînement autorisés, cibles conçues pour être attaquées, résultats vérifiables.

@@ -58,7 +58,7 @@ Les familles ouvertes ont comblé une grande partie de l'écart sur l'extraction
 
 - [OpenAI — API Reference](https://developers.openai.com/api/reference/overview) — la référence de l'API la plus répandue, paramètre par paramètre.
 - [Claude — Messages API](https://platform.claude.com/docs/en/api/messages) — le format de conversation, les blocs de contenu, l'usage d'outils.
-- [Gemini API](https://ai.google.dev/gemini-api/docs) — la troisième famille à connaître, notamment sur le multimodal.
+- [Gemini API](https://aistudio.google.com/docs) — la troisième famille à connaître, notamment sur le multimodal.
 - [Hugging Face — Hub](https://huggingface.co/docs/hub/en/index) — comment sont distribués modèles, jeux de données et démonstrations.
 - [Ollama](https://ollama.com/) — faire tourner un modèle ouvert en local : la façon la moins chère de tester une idée, et la seule quand les données ne sortent pas.
 - [OpenAI Cookbook](https://github.com/openai/openai-cookbook) — des exemples qui tournent, maintenus par l'éditeur.

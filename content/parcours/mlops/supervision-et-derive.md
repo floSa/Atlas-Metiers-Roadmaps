@@ -56,9 +56,9 @@ La **dérive des données** est un changement de distribution des entrées : ell
 
 ## Pour apprendre
 
-- [Prometheus — Getting Started](https://prometheus.io/docs/tutorials/getting_started/) — instrumenter un service et écrire ses premières alertes.
+- [Prometheus — Getting Started](https://prometheus.io/docs/introduction/first_steps/) — instrumenter un service et écrire ses premières alertes.
 - [Grafana Docs](https://grafana.com/docs/) — construire le tableau de bord à quatre panneaux et ses règles d'alerte.
-- [Evidently — Documentation](https://docs.evidentlyai.com/) — les rapports de dérive et de qualité, en libre.
+- [Evidently — Documentation](https://docs.evidentlyai.com/introduction) — les rapports de dérive et de qualité, en libre.
 - [NannyML — Documentation](https://nannyml.readthedocs.io/en/stable/) — l'estimation de performance sans vérité terrain, et ses hypothèses.
 - [OpenTelemetry — Documentation](https://opentelemetry.io/docs/) — le socle commun de traces et de métriques, à poser avant de choisir un outil de visualisation.
 - [Difference Between Observability and Monitoring](https://aws.amazon.com/compare/the-difference-between-monitoring-and-observability/) — la distinction, courte, à avoir en tête avant d'outiller.

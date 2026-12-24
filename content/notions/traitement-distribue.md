@@ -43,7 +43,7 @@ L'angle est le coût récurrent plutôt que la faisabilité. Une requête de tab
 ## Pour aller plus loin
 
 - [Apache Spark — documentation](https://spark.apache.org/documentation.html) — la référence, si le socle est imposé.
-- [What Is Hadoop? — Databricks](https://www.databricks.com/glossary/hadoop) — le contexte historique, utile pour lire des architectures existantes.
+- [What Is Hadoop? — Databricks](https://www.databricks.com/blog/what-is-hadoop) — le contexte historique, utile pour lire des architectures existantes.
 - [Batch and Streaming Demystified](https://towardsdatascience.com/batch-and-streaming-demystified-for-unification-dee0b48f921d/) — la distinction lot/flux, souvent confondue avec la question du volume.
 
 ## Appelée par

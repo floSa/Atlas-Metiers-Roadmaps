@@ -62,4 +62,4 @@ L'exercice adverse complet — construire les chemins d'attaque, les démontrer,
 - [GitHub MCP Exploited](https://invariantlabs.ai/blog/mcp-github-vulnerability) — un cas réel et complet : entrée non fiable, capacité d'action, canal de sortie.
 - [Claude — Atténuer jailbreaks et injections](https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/mitigate-jailbreaks) — des contre-mesures concrètes, avec leurs limites reconnues.
 - [Promptfoo — Red team](https://www.promptfoo.dev/docs/red-team/) — des scénarios adverses intégrables directement à une chaîne d'intégration continue.
-- [MCP — Spécification d'autorisation](https://modelcontextprotocol.io/specification/2025-11-25/basic/authorization) — la partie du protocole qui décide si l'agent devient une porte d'entrée.
+- [MCP — Spécification d'autorisation](https://modelcontextprotocol.io/specification/latest/basic/authorization) — la partie du protocole qui décide si l'agent devient une porte d'entrée.

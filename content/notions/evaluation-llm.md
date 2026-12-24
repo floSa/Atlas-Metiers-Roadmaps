@@ -60,7 +60,7 @@ L'évaluation est ce qui transforme un audit en capacité durable. Le corpus est
 
 ## Pour aller plus loin
 
-- [Demystifying evals for AI agents — Anthropic](https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents) — pourquoi commencer par le déterministe et comment construire un jeu qui sert.
+- [Demystifying evals for AI agents — Anthropic](https://www.anthropic.com/research/demystifying-evals-for-ai-agents) — pourquoi commencer par le déterministe et comment construire un jeu qui sert.
 - [DeepEval — framework d'évaluation open source](https://www.deepeval.com/) — l'outillage, si l'on ne veut pas écrire le harnais soi-même.
 - [Why Evals Matter — LangSmith Evaluations](https://www.youtube.com/watch?v=vygFgCNR7WA) — la série vidéo, orientée mise en pratique.
 - [HackAPrompt Dataset](https://huggingface.co/datasets/hackaprompt/hackaprompt-dataset) — corpus d'attaques réelles, point de départ d'une évaluation adverse.
