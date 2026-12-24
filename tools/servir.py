@@ -39,7 +39,7 @@ def main() -> int:
         return 1
     os.chdir(RACINE)
     socketserver.TCPServer.allow_reuse_address = True
-    with socketserver.TCPServer(("0.0.0.0", port), functools.partial(Handler, directory=str(RACINE))) as srv:
+    with socketserver.TCPServer(("127.0.0.1", port), functools.partial(Handler, directory=str(RACINE))) as srv:
         print(f"http://localhost:{port}")
         srv.serve_forever()
     return 0
