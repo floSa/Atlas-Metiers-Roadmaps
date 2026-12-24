@@ -83,8 +83,7 @@ ANTIROBOT = re.compile(
     r"are you a robot|captcha|incapsula|access denied|attention required",
     re.I,
 )
-# Une vraie page peut contenir le mot << captcha >> dans son code (Wikipedia, tidyverse,
-# Kaggle). Un interstitiel l'annonce dans son titre, ou ne contient presque rien d'autre.
+# Une vraie page peut contenir le mot << captcha >> dans son code (Wikipedia, tidyverse). Un interstitiel l'annonce dans son titre, ou ne contient presque rien d'autre.
 TITRE = re.compile(r"<title[^>]*>(.*?)</title>", re.I | re.S)
 
 
@@ -181,7 +180,7 @@ def interroger(url: str, methode: str) -> tuple[int, str, str]:
     with opener.open(requete, timeout=TIMEOUT) as reponse:
         corps = ""
         if methode == "GET":
-            brut = reponse.read(4096)
+            brut = reponse.read(131072)  # moins, et on ne voit que l'en-tete de la page
             corps = brut.decode(reponse.headers.get_content_charset() or "utf-8", "replace")
         return reponse.status, reponse.geturl(), corps
 
