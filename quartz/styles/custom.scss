@@ -126,13 +126,17 @@ pre:has(> code.mermaid) {
 }
 
 /* Deux colonnes partout : la barre laterale, puis le contenu. Quartz en reserve
- * une troisieme a droite meme vide, ce qui coute un tiers de l'ecran. */
-.page > #quartz-body {
-  grid-template-columns: 320px auto;
-  grid-template-areas:
-    "grid-sidebar-left grid-header"
-    "grid-sidebar-left grid-center"
-    "grid-sidebar-left grid-footer";
+ * une troisieme a droite meme vide, ce qui coute un tiers de l'ecran. Au
+ * telephone, on garde la colonne unique de Quartz : imposer ici les 320 px de la
+ * barre ne laissait que 50 px au texte. */
+@media all and (min-width: 801px) {
+  .page > #quartz-body {
+    grid-template-columns: 320px auto;
+    grid-template-areas:
+      "grid-sidebar-left grid-header"
+      "grid-sidebar-left grid-center"
+      "grid-sidebar-left grid-footer";
+  }
 }
 
 .page > #quartz-body .page-header {
@@ -288,13 +292,24 @@ article table tr:last-child td {
 article .mermaid,
 article pre.mermaid {
   display: flex;
-  justify-content: center;
+  // "safe" : un schema plus large que l'ecran s'aligne a gauche au lieu de
+  // deborder des deux cotes, ou son debut serait hors d'atteinte.
+  justify-content: safe center;
   margin: 1.2rem 0;
 }
 
 article .mermaid svg {
   max-width: 100%;
   height: auto;
+}
+
+// Au telephone, un schema de 1800 px reduit a 340 ne se lit plus : il garde sa
+// taille et defile sous le doigt.
+@media all and (max-width: 800px) {
+  article .mermaid svg {
+    max-width: none;
+    flex-shrink: 0;
+  }
 }
 
 /* ---------------------------------------------------------------------------
@@ -377,4 +392,15 @@ article .mermaid {
   .node.clickable {
     cursor: pointer;
   }
+}
+
+/* Contraste : Quartz pose le pied de page a 70 % d'opacite et la page courante de
+ * l'explorateur en --tertiary, sous le seuil de lecture de 4,5 pour 1. */
+footer {
+  opacity: 1;
+}
+
+.explorer li > a.active {
+  color: var(--secondary);
+  font-weight: 600;
 }

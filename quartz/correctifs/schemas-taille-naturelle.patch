@@ -1,0 +1,14 @@
+diff --git a/quartz/components/scripts/mermaid.inline.ts b/quartz/components/scripts/mermaid.inline.ts
+index 10399739..e2526c2e 100644
+--- a/quartz/components/scripts/mermaid.inline.ts
++++ b/quartz/components/scripts/mermaid.inline.ts
+@@ -223,6 +223,9 @@ document.addEventListener("nav", async () => {
+     mermaid.initialize({
+       startOnLoad: false,
+       securityLevel: "loose",
++      // Taille naturelle : c'est custom.scss qui reduit le schema a la colonne sur
++      // ordinateur, et le laisse defiler au telephone, ou il devenait illisible.
++      flowchart: { useMaxWidth: false },
+       theme: darkMode ? "dark" : "base",
+       themeVariables: {
+         fontFamily: computedStyleMap["--codeFont"],
