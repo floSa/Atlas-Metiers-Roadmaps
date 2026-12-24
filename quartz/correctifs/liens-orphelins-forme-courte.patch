@@ -1,5 +1,5 @@
 diff --git a/quartz/plugins/transformers/ofm.ts b/quartz/plugins/transformers/ofm.ts
-index 7a523aa..f80f355 100644
+index 7a523aa5..eadd3833 100644
 --- a/quartz/plugins/transformers/ofm.ts
 +++ b/quartz/plugins/transformers/ofm.ts
 @@ -280,7 +280,21 @@ export const ObsidianFlavoredMarkdown: QuartzTransformerPlugin<Partial<Options>>
@@ -25,3 +25,12 @@ index 7a523aa..f80f355 100644
                    if (!exists) {
                      return {
                        type: "html",
+@@ -688,7 +702,7 @@ export const ObsidianFlavoredMarkdown: QuartzTransformerPlugin<Partial<Options>>
+                     tagName: "button",
+                     properties: {
+                       className: ["expand-button"],
+-                      "aria-label": "Expand mermaid diagram",
++                      "aria-label": "Agrandir le schéma",
+                       "data-view-component": true,
+                     },
+                     children: [

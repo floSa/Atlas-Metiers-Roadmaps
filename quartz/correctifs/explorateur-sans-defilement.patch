@@ -1,0 +1,28 @@
+diff --git a/quartz/components/Explorer.tsx b/quartz/components/Explorer.tsx
+index e4cbcaba..75c9d56c 100644
+--- a/quartz/components/Explorer.tsx
++++ b/quartz/components/Explorer.tsx
+@@ -80,6 +80,7 @@ export default ((userOpts?: Partial<Options>) => {
+           type="button"
+           class="explorer-toggle mobile-explorer hide-until-loaded"
+           data-mobile={true}
++          aria-label={opts.title ?? i18n(cfg.locale).components.explorer.title}
+           aria-controls={id}
+         >
+           <svg
+diff --git a/quartz/components/scripts/explorer.inline.ts b/quartz/components/scripts/explorer.inline.ts
+index 3c6851c7..c0ce2019 100644
+--- a/quartz/components/scripts/explorer.inline.ts
++++ b/quartz/components/scripts/explorer.inline.ts
+@@ -228,7 +228,10 @@ async function setupExplorer(currentSlug: FullSlug) {
+       // try to scroll to the active element if it exists
+       const activeElement = explorerUl.querySelector(".active")
+       if (activeElement) {
+-        activeElement.scrollIntoView({ behavior: "smooth" })
++        // scrollIntoView fait defiler la page entiere avec la liste : on ouvrait
++        // chaque page au milieu, titre hors de l'ecran. On ne deplace que la liste.
++        explorerUl.scrollTop +=
++          activeElement.getBoundingClientRect().top - explorerUl.getBoundingClientRect().top
+       }
+     }
+ 

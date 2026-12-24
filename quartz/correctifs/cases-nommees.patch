@@ -1,0 +1,13 @@
+diff --git a/quartz/components/scripts/checkbox.inline.ts b/quartz/components/scripts/checkbox.inline.ts
+index 50ab0425..77b39b22 100644
+--- a/quartz/components/scripts/checkbox.inline.ts
++++ b/quartz/components/scripts/checkbox.inline.ts
+@@ -8,6 +8,8 @@ document.addEventListener("nav", () => {
+   ) as NodeListOf<HTMLInputElement>
+   checkboxes.forEach((el, index) => {
+     const elId = checkboxId(index)
++    // Sans nom, un lecteur d'ecran annonce << case a cocher >> et rien d'autre.
++    el.setAttribute("aria-label", el.parentElement?.textContent?.trim() ?? "")
+ 
+     const switchState = (e: Event) => {
+       const newCheckboxState = (e.target as HTMLInputElement)?.checked ? "true" : "false"
