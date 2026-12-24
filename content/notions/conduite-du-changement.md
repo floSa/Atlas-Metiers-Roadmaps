@@ -3,7 +3,7 @@ title: Conduite du changement
 tags: [notion, conduite-du-changement, adoption, resistance, organisation]
 date: 2026-09-16
 statut: actif
-appelee-par: [forward-deployed-engineer, bi-analyst]
+appelee-par: [forward-deployed-engineer, bi-analyst, architecte-ia]
 ---
 
 Travail visant à ce qu'un système nouveau soit réellement utilisé par ceux dont il modifie le travail — ce qui suppose de traiter les raisons pour lesquelles ils pourraient ne pas le faire.
@@ -47,5 +47,6 @@ Un modèle juste que personne n'utilise ne vaut rien, et un chiffre juste qu'on 
 
 - [[parcours/forward-deployed-engineer/index|Forward Deployed Engineer]]
 - [[parcours/bi-analyst/index|BI Analyst]]
+- [[parcours/architecte-ia/index|Architecte IA]]
 
 Voisines : [[notions/gestion-parties-prenantes]], [[notions/reingenierie-de-processus]], [[notions/transfert-de-competences]].

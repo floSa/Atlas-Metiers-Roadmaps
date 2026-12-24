@@ -3,7 +3,7 @@ title: Arbitrage déterministe / probabiliste
 tags: [notion, arbitrage, automatisation, ia-generative, conception]
 date: 2026-09-16
 statut: actif
-appelee-par: [forward-deployed-engineer, ai-product-builder]
+appelee-par: [forward-deployed-engineer, ai-product-builder, architecte-ia]
 ---
 
 Décision, prise étape par étape sur un processus, de traiter chaque étape par un mécanisme dont le résultat est vérifiable par construction — script, requête, webhook, moteur de règles, RPA — ou par un modèle dont le résultat est probable.
@@ -66,5 +66,6 @@ L'erreur est inversée : on ne met pas trop peu d'IA, on met un LLM dans une fon
 
 - [[parcours/forward-deployed-engineer/index|Forward Deployed Engineer]]
 - [[parcours/ai-product-builder/index|AI Product Builder]]
+- [[parcours/architecte-ia/index|Architecte IA]]
 
 Voisines : [[notions/reingenierie-de-processus]], [[notions/roi-des-projets-ia]], [[notions/choix-de-modele]], [[notions/bpmn]].

@@ -10,6 +10,7 @@ Chaque parcours part d'une roadmap cliquable et se découpe en pages courtes.
 | [[parcours/data-scientist/index\|Data Scientist]] | Maths, statistiques, code, machine learning, deep learning |
 | [[parcours/data-engineer/index\|Data Engineer]] | Ingestion, stockage, transformation, orchestration |
 | [[parcours/ai-engineer/index\|AI Engineer]] | Bâtir un système sur des modèles pré-entraînés : API, RAG, coût |
+| [[parcours/architecte-ia/index\|Architecte IA]] | Décider de la forme, du coût, de la qualité et de la sécurité, et l'écrire |
 | [[parcours/data-analyst/index\|Data Analyst]] | De la question métier à la réponse chiffrée |
 | [[parcours/bi-analyst/index\|BI Analyst]] | Entrepôt, modélisation, définitions partagées, tableaux de bord |
 | [[parcours/mlops/index\|MLOps]] | Versionnement, CI/CD, supervision, dérive, coûts |

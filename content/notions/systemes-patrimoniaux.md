@@ -3,7 +3,7 @@ title: Systèmes patrimoniaux
 tags: [notion, legacy, erp, crm, interfacage, integration]
 date: 2026-09-16
 statut: actif
-appelee-par: [forward-deployed-engineer]
+appelee-par: [forward-deployed-engineer, architecte-ia]
 ---
 
 Applications anciennes qui portent encore une activité réelle — ERP, CRM, bases métier, progiciels spécifiques — et qu'on doit intégrer sans pouvoir les remplacer.
@@ -48,5 +48,6 @@ Le connecteur est le composant qui survivra le plus longtemps et sera repris par
 ## Appelée par
 
 - [[parcours/forward-deployed-engineer/index|Forward Deployed Engineer]]
+- [[parcours/architecte-ia/index|Architecte IA]]
 
 Voisines : [[notions/conception-d-api]], [[notions/mcp]], [[notions/qualite-des-donnees]], [[notions/collecte-de-donnees]].

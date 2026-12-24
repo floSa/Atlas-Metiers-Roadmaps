@@ -3,7 +3,7 @@ title: Coût et latence d'inférence
 tags: [notion, cout, latence, inference, llm, budget]
 date: 2026-09-16
 statut: actif
-appelee-par: [forward-deployed-engineer, ai-product-builder]
+appelee-par: [forward-deployed-engineer, ai-product-builder, architecte-ia]
 ---
 
 Ce que coûte et ce que prend de temps un appel à un modèle, en fonction du nombre de jetons traités, du modèle choisi et de la façon dont les appels sont organisés.
@@ -50,5 +50,6 @@ Le budget par utilisateur et par mois est une contrainte de modèle économique,
 
 - [[parcours/forward-deployed-engineer/index|Forward Deployed Engineer]]
 - [[parcours/ai-product-builder/index|AI Product Builder]]
+- [[parcours/architecte-ia/index|Architecte IA]]
 
 Voisines : [[notions/choix-de-modele]], [[notions/observabilite]], [[notions/roi-des-projets-ia]], [[notions/agents-llm]].

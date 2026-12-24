@@ -3,7 +3,7 @@ title: Intégration continue
 tags: [notion, integration-continue, ci-cd, livraison, ingenierie]
 date: 2026-09-16
 statut: actif
-appelee-par: [forward-deployed-engineer, ai-product-builder, ai-red-teaming]
+appelee-par: [forward-deployed-engineer, ai-product-builder, ai-red-teaming, architecte-ia]
 ---
 
 Pratique consistant à fusionner fréquemment le travail dans une branche commune, en faisant exécuter automatiquement, à chaque fusion, la chaîne de vérifications qui décide si le résultat est livrable.
@@ -55,5 +55,6 @@ Le corpus d'attaques tourne à chaque changement de prompt, de modèle, de versi
 - [[parcours/forward-deployed-engineer/index|Forward Deployed Engineer]]
 - [[parcours/ai-product-builder/index|AI Product Builder]]
 - [[parcours/ai-red-teaming/index|AI Red Teaming]]
+- [[parcours/architecte-ia/index|Architecte IA]]
 
 Voisines : [[notions/tests-logiciels]], [[notions/conteneurisation]], [[notions/evaluation-llm]], [[notions/plateforme-de-deploiement]].

@@ -3,7 +3,7 @@ title: Embeddings et bases vectorielles
 tags: [notion, embeddings, vecteurs, recherche-semantique, rag]
 date: 2026-09-16
 statut: actif
-appelee-par: [forward-deployed-engineer, ai-product-builder]
+appelee-par: [forward-deployed-engineer, ai-product-builder, architecte-ia]
 ---
 
 Représentation d'un texte, d'une image ou d'un son par un vecteur numérique tel que la proximité géométrique traduise une proximité de sens — et les bases de données conçues pour chercher rapidement les plus proches voisins dans cet espace.
@@ -50,5 +50,6 @@ Nécessaires seulement si le produit a un corpus propre à interroger. Beaucoup 
 
 - [[parcours/forward-deployed-engineer/index|Forward Deployed Engineer]]
 - [[parcours/ai-product-builder/index|AI Product Builder]]
+- [[parcours/architecte-ia/index|Architecte IA]]
 
 Voisines : [[notions/rag]], [[notions/traitement-langage-naturel]], [[notions/donnees-sensibles]].

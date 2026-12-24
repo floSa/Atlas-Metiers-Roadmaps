@@ -3,7 +3,7 @@ title: RAG — génération augmentée par la récupération
 tags: [notion, rag, recuperation, llm, corpus]
 date: 2026-09-16
 statut: actif
-appelee-par: [forward-deployed-engineer, ai-product-builder, ai-red-teaming]
+appelee-par: [forward-deployed-engineer, ai-product-builder, ai-red-teaming, architecte-ia]
 ---
 
 Architecture qui va chercher, au moment de la requête, les extraits de documents pertinents dans un corpus, puis les place dans le contexte du modèle pour qu'il réponde à partir de ce qu'on lui a fourni plutôt que de ce qu'il a mémorisé.
@@ -69,5 +69,6 @@ L'index est une surface d'attaque à part entière. Faire indexer un document su
 - [[parcours/forward-deployed-engineer/index|Forward Deployed Engineer]]
 - [[parcours/ai-product-builder/index|AI Product Builder]]
 - [[parcours/ai-red-teaming/index|AI Red Teaming]]
+- [[parcours/architecte-ia/index|Architecte IA]]
 
 Voisines : [[notions/embeddings-et-bases-vectorielles]], [[notions/agents-llm]], [[notions/injection-de-prompt]], [[notions/evaluation-llm]].

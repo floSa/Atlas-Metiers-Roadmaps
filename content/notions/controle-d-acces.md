@@ -3,7 +3,7 @@ title: Contrôle d'accès
 tags: [notion, controle-d-acces, authentification, autorisation, moindre-privilege]
 date: 2026-09-16
 statut: actif
-appelee-par: [ai-red-teaming, forward-deployed-engineer, ai-product-builder, bi-analyst]
+appelee-par: [ai-red-teaming, forward-deployed-engineer, ai-product-builder, bi-analyst, architecte-ia]
 ---
 
 Ensemble des mécanismes qui établissent qui est l'appelant (authentification), ce qu'il a le droit de faire (autorisation), et qui garantissent que cette identité est conservée jusqu'à la couche où la donnée est réellement lue.
@@ -60,5 +60,6 @@ Les droits d'accès par ligne dans l'outil de restitution sont à la fois une fo
 - [[parcours/forward-deployed-engineer/index|Forward Deployed Engineer]]
 - [[parcours/ai-product-builder/index|AI Product Builder]]
 - [[parcours/bi-analyst/index|BI Analyst]]
+- [[parcours/architecte-ia/index|Architecte IA]]
 
 Voisines : [[notions/conception-d-api]], [[notions/donnees-sensibles]], [[notions/garde-fous]], [[notions/mcp]].

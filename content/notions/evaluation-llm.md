@@ -3,7 +3,7 @@ title: Évaluation des systèmes à base de LLM
 tags: [notion, evaluation, llm, qualite, mesure]
 date: 2026-09-16
 statut: actif
-appelee-par: [forward-deployed-engineer, ai-product-builder, ai-red-teaming]
+appelee-par: [forward-deployed-engineer, ai-product-builder, ai-red-teaming, architecte-ia]
 ---
 
 Pratique consistant à mesurer le comportement d'un système génératif sur un jeu de cas fixé, avec des critères décidés à l'avance, de façon rejouable à chaque changement de prompt, de modèle, d'outil ou de corpus.
@@ -70,5 +70,6 @@ L'évaluation est ce qui transforme un audit en capacité durable. Le corpus est
 - [[parcours/forward-deployed-engineer/index|Forward Deployed Engineer]]
 - [[parcours/ai-product-builder/index|AI Product Builder]]
 - [[parcours/ai-red-teaming/index|AI Red Teaming]]
+- [[parcours/architecte-ia/index|Architecte IA]]
 
 Voisines : [[notions/observabilite]], [[notions/tests-logiciels]], [[notions/integration-continue]], [[notions/metriques-evaluation-ml]].

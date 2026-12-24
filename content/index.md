@@ -2,7 +2,7 @@
 title: Les métiers de l'IA et de la data
 ---
 
-Se former sur les métiers de l'IA et de la data : ce qu'il faut savoir faire, et où l'apprendre gratuitement.
+Se former sur les métiers de l'IA et de la data : ce qu'il faut savoir faire, et où l'apprendre, le plus souvent gratuitement.
 
 | Métier | En deux mots |
 |---|---|
@@ -10,6 +10,7 @@ Se former sur les métiers de l'IA et de la data : ce qu'il faut savoir faire, e
 | [[parcours/data-scientist/index\|Data Scientist]] | Maths, statistiques, code, machine learning, deep learning |
 | [[parcours/data-engineer/index\|Data Engineer]] | Ingestion, stockage, transformation, orchestration |
 | [[parcours/ai-engineer/index\|AI Engineer]] | Bâtir un système sur des modèles pré-entraînés : API, RAG, coût |
+| [[parcours/architecte-ia/index\|Architecte IA]] | Décider de la forme, du coût, de la qualité et de la sécurité, et l'écrire |
 | [[parcours/data-analyst/index\|Data Analyst]] | De la question métier à la réponse chiffrée |
 | [[parcours/bi-analyst/index\|BI Analyst]] | Entrepôt, modélisation, définitions partagées, tableaux de bord |
 | [[parcours/mlops/index\|MLOps]] | Versionnement, CI/CD, supervision, dérive, coûts |
@@ -20,6 +21,6 @@ Se former sur les métiers de l'IA et de la data : ce qu'il faut savoir faire, e
 | [[parcours/prompt-engineering/index\|Prompt Engineering]] | Ce qui marche encore, et le context engineering |
 | [[parcours/computer-science/index\|Computer Science]] | Algorithmique, systèmes, réseau, bases de données, sécurité |
 
-[[ressources/index|Toutes les ressources de formation]] — gratuites, vérifiées, classées par usage.
+[[ressources/index|Toutes les ressources de formation]] — classées par usage ; les rares payantes sont signalées.
 
 [[ne-pas-confondre|Ne pas confondre ces métiers]] — ce qui sépare vraiment des titres qui se ressemblent.

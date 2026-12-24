@@ -3,7 +3,7 @@ title: Injection de prompt
 tags: [notion, injection-de-prompt, securite, llm, attaque]
 date: 2026-09-16
 statut: actif
-appelee-par: [forward-deployed-engineer, ai-product-builder, ai-red-teaming]
+appelee-par: [forward-deployed-engineer, ai-product-builder, ai-red-teaming, architecte-ia]
 ---
 
 Attaque qui exploite le fait qu'un modèle de langage ne dispose d'aucun mécanisme pour distinguer une instruction émise par son concepteur d'une instruction présente dans les données qu'il lit.
@@ -65,5 +65,6 @@ C'est le cœur du métier. L'angle du testeur porte moins sur la formulation que
 - [[parcours/forward-deployed-engineer/index|Forward Deployed Engineer]]
 - [[parcours/ai-product-builder/index|AI Product Builder]]
 - [[parcours/ai-red-teaming/index|AI Red Teaming]]
+- [[parcours/architecte-ia/index|Architecte IA]]
 
 Voisines : [[notions/garde-fous]], [[notions/agents-llm]], [[notions/modelisation-de-la-menace]], [[notions/controle-d-acces]].

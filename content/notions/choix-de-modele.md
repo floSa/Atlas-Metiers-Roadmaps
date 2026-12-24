@@ -3,7 +3,7 @@ title: Choix de modèle
 tags: [notion, choix-de-modele, llm, arbitrage, cout]
 date: 2026-09-16
 statut: actif
-appelee-par: [forward-deployed-engineer, ai-product-builder]
+appelee-par: [forward-deployed-engineer, ai-product-builder, architecte-ia]
 ---
 
 Décision portant sur le modèle qui traitera une tâche donnée — famille, taille, mode de raisonnement, hébergement — à partir de contraintes qui ne sont presque jamais uniquement de qualité.
@@ -47,5 +47,6 @@ Le critère dominant n'est pas la qualité de tête de gamme mais le **coût par
 
 - [[parcours/forward-deployed-engineer/index|Forward Deployed Engineer]]
 - [[parcours/ai-product-builder/index|AI Product Builder]]
+- [[parcours/architecte-ia/index|Architecte IA]]
 
 Voisines : [[notions/cout-et-latence-inference]], [[notions/affinage-de-modele]], [[notions/evaluation-llm]], [[notions/arbitrage-deterministe-probabiliste]].

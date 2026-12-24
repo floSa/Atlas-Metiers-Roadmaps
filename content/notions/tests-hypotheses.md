@@ -3,7 +3,7 @@ title: Tests d'hypothèses
 tags: [notion, statistiques, tests, inference, p-value]
 date: 2026-09-16
 statut: actif
-appelee-par: [data-analyst, bi-analyst]
+appelee-par: [data-analyst, bi-analyst, architecte-ia]
 ---
 
 Procédure qui évalue si un écart observé sur un échantillon est compatible avec l'hypothèse qu'il n'existe aucun écart réel dans la population — et rien de plus que cela.
@@ -49,5 +49,6 @@ L'usage n'est presque jamais un test formel publié, c'est une discipline de seu
 
 - [[parcours/data-analyst/index|Data Analyst]]
 - [[parcours/bi-analyst/index|BI Analyst]]
+- [[parcours/architecte-ia/index|Architecte IA]]
 
 Voisines : [[notions/statistiques-descriptives]], [[notions/ab-testing]], [[notions/analyse-correlation]].

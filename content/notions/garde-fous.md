@@ -3,7 +3,7 @@ title: Garde-fous
 tags: [notion, garde-fous, securite, llm, moderation]
 date: 2026-09-16
 statut: actif
-appelee-par: [forward-deployed-engineer, ai-product-builder, ai-red-teaming]
+appelee-par: [forward-deployed-engineer, ai-product-builder, ai-red-teaming, architecte-ia]
 ---
 
 Dispositifs placés autour d'un modèle pour contraindre ce qui entre, ce qui sort et ce que le système a le droit de faire, de manière à ce qu'une défaillance du modèle ne devienne pas une défaillance du système.
@@ -56,5 +56,6 @@ Ce qui est propre au red teaming, c'est de tester les garde-fous **dans l'ordre 
 - [[parcours/forward-deployed-engineer/index|Forward Deployed Engineer]]
 - [[parcours/ai-product-builder/index|AI Product Builder]]
 - [[parcours/ai-red-teaming/index|AI Red Teaming]]
+- [[parcours/architecte-ia/index|Architecte IA]]
 
 Voisines : [[notions/injection-de-prompt]], [[notions/controle-d-acces]], [[notions/agents-llm]], [[notions/observabilite]].

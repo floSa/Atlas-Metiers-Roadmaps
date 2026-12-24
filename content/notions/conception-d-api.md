@@ -3,7 +3,7 @@ title: Conception d'API
 tags: [notion, api, rest, contrat, integration]
 date: 2026-09-16
 statut: actif
-appelee-par: [forward-deployed-engineer, ai-product-builder, ai-red-teaming]
+appelee-par: [forward-deployed-engineer, ai-product-builder, ai-red-teaming, architecte-ia]
 ---
 
 Définition du contrat par lequel un système expose ses capacités à un autre : les ressources, les opérations, les formats, les erreurs et les règles d'évolution.
@@ -56,5 +56,6 @@ Dès qu'une sortie de modèle atteint un interpréteur — SQL, shell, gabarit, 
 - [[parcours/forward-deployed-engineer/index|Forward Deployed Engineer]]
 - [[parcours/ai-product-builder/index|AI Product Builder]]
 - [[parcours/ai-red-teaming/index|AI Red Teaming]]
+- [[parcours/architecte-ia/index|Architecte IA]]
 
 Voisines : [[notions/controle-d-acces]], [[notions/systemes-patrimoniaux]], [[notions/mcp]], [[notions/tests-logiciels]].

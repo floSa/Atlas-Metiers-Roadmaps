@@ -3,7 +3,7 @@ title: Observabilité
 tags: [notion, observabilite, traces, supervision, exploitation]
 date: 2026-09-16
 statut: actif
-appelee-par: [forward-deployed-engineer, ai-product-builder, ai-red-teaming]
+appelee-par: [forward-deployed-engineer, ai-product-builder, ai-red-teaming, architecte-ia]
 ---
 
 Capacité à reconstituer ce qu'un système a fait, à partir de ce qu'il a émis — traces, journaux et métriques — sans avoir à le reproduire ni à le modifier.
@@ -56,5 +56,6 @@ Le red teamer évalue aussi la détection : l'attaque a-t-elle produit une alert
 - [[parcours/forward-deployed-engineer/index|Forward Deployed Engineer]]
 - [[parcours/ai-product-builder/index|AI Product Builder]]
 - [[parcours/ai-red-teaming/index|AI Red Teaming]]
+- [[parcours/architecte-ia/index|Architecte IA]]
 
 Voisines : [[notions/evaluation-llm]], [[notions/cout-et-latence-inference]], [[notions/integration-continue]], [[notions/mesure-d-usage-produit]].

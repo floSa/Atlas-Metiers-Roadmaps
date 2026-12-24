@@ -3,7 +3,7 @@ title: Gouvernance de l'IA
 tags: [notion, gouvernance, ai-act, conformite, risque]
 date: 2026-09-16
 statut: actif
-appelee-par: [forward-deployed-engineer, ai-red-teaming]
+appelee-par: [forward-deployed-engineer, ai-red-teaming, architecte-ia]
 ---
 
 Ensemble des dispositifs — inventaire, classification par risque, documentation, supervision humaine, responsabilités nommées — qui rendent une organisation capable de dire ce que font ses systèmes d'IA et qui en répond.
@@ -52,5 +52,6 @@ La gouvernance est ce qui donne une suite aux constats. Le red teaming n'est pas
 
 - [[parcours/forward-deployed-engineer/index|Forward Deployed Engineer]]
 - [[parcours/ai-red-teaming/index|AI Red Teaming]]
+- [[parcours/architecte-ia/index|Architecte IA]]
 
 Voisines : [[notions/rgpd]], [[notions/donnees-sensibles]], [[notions/modelisation-de-la-menace]], [[notions/evaluation-llm]].

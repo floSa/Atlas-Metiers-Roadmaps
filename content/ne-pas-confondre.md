@@ -13,6 +13,17 @@ Les titres se ressemblent et se recouvrent. Ce qui les sépare n'est pas la list
 | Solutions Architect | une cible cohérente | au schéma d'architecture |
 | **Forward Deployed Engineer** | un système adopté en production chez le client | quand le client s'en sert sans lui |
 
+## Autour de l'architecture
+
+| Rôle | Ce qu'il produit | Où s'arrête sa responsabilité |
+|---|---|---|
+| **[[parcours/architecte-ia/index\|Architecte IA]]** | des décisions écrites, chiffrées et vérifiées : forme, coût, qualité, sécurité, repli | quand le système tient ses exigences en service et qu'un autre sait le reprendre |
+| AI Engineer | le système qui met ces décisions en œuvre | à la qualité, au coût et à la latence de ce qu'il construit |
+| MLOps | la chaîne qui livre, surveille et remet en route | à la disponibilité et à la dérive des modèles servis |
+| Data Engineer | les données que le système lit | aux tables et aux flux |
+
+La question qui tranche : **qui répond du choix quand il s'avère mauvais ?** L'AI Engineer choisit une bibliothèque ; l'architecte choisit ce qui sera coûteux à défaire, et signe.
+
 ## Autour de la sécurité des systèmes d'IA
 
 | Rôle | Ce qu'il produit | Où s'arrête sa responsabilité |

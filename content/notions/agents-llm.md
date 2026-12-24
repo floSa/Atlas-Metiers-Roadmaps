@@ -3,7 +3,7 @@ title: Agents à base de LLM
 tags: [notion, agents, llm, outils, autonomie]
 date: 2026-09-16
 statut: actif
-appelee-par: [forward-deployed-engineer, ai-product-builder]
+appelee-par: [forward-deployed-engineer, ai-product-builder, architecte-ia]
 ---
 
 Systèmes où un modèle de langage décide lui-même, à chaque tour, s'il répond ou s'il appelle un outil, et boucle sur le résultat obtenu jusqu'à ce qu'une condition d'arrêt soit atteinte.
@@ -59,5 +59,6 @@ L'usage rentable d'un agent dans ce métier est souvent dans l'atelier plutôt q
 
 - [[parcours/forward-deployed-engineer/index|Forward Deployed Engineer]]
 - [[parcours/ai-product-builder/index|AI Product Builder]]
+- [[parcours/architecte-ia/index|Architecte IA]]
 
 Voisines : [[notions/mcp]], [[notions/garde-fous]], [[notions/evaluation-llm]], [[notions/cout-et-latence-inference]].

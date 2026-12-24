@@ -3,7 +3,7 @@ title: Retour sur investissement des projets d'IA
 tags: [notion, roi, valeur, cout-complet, decision]
 date: 2026-09-16
 statut: actif
-appelee-par: [forward-deployed-engineer, ai-product-builder]
+appelee-par: [forward-deployed-engineer, ai-product-builder, architecte-ia]
 ---
 
 Mise en regard de la valeur réellement créée par un système et de son coût complet, y compris ce qu'il coûtera à faire vivre une fois que son auteur sera parti.
@@ -49,5 +49,6 @@ Le calcul se fait sur trois ans et inclut le **temps de reprise du code génér�
 
 - [[parcours/forward-deployed-engineer/index|Forward Deployed Engineer]]
 - [[parcours/ai-product-builder/index|AI Product Builder]]
+- [[parcours/architecte-ia/index|Architecte IA]]
 
 Voisines : [[notions/cadrage-besoin]], [[notions/cout-et-latence-inference]], [[notions/reingenierie-de-processus]], [[notions/mesure-d-usage-produit]].

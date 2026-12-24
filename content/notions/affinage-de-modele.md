@@ -3,7 +3,7 @@ title: Affinage de modèle
 tags: [notion, affinage, fine-tuning, llm, entrainement]
 date: 2026-09-16
 statut: actif
-appelee-par: [forward-deployed-engineer, ai-red-teaming]
+appelee-par: [forward-deployed-engineer, ai-red-teaming, architecte-ia]
 ---
 
 Poursuite de l'entraînement d'un modèle pré-entraîné sur un jeu d'exemples propres à un usage, de manière à en modifier le comportement par défaut.
@@ -49,5 +49,6 @@ Traiter un affinage comme une opération sans conséquence de sécurité est une
 
 - [[parcours/forward-deployed-engineer/index|Forward Deployed Engineer]]
 - [[parcours/ai-red-teaming/index|AI Red Teaming]]
+- [[parcours/architecte-ia/index|Architecte IA]]
 
 Voisines : [[notions/rag]], [[notions/choix-de-modele]], [[notions/donnees-sensibles]], [[notions/apprentissage-supervise]].

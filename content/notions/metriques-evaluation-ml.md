@@ -3,7 +3,7 @@ title: Métriques d'évaluation en apprentissage automatique
 tags: [notion, metriques, evaluation, classification, machine-learning]
 date: 2026-09-16
 statut: actif
-appelee-par: [data-analyst]
+appelee-par: [data-analyst, architecte-ia]
 ---
 
 Mesures qui résument la performance d'un modèle sur des données qu'il n'a pas vues, chacune privilégiant un type d'erreur différent.
@@ -48,5 +48,6 @@ La métrique se choisit avec le métier avant d'entraîner, parce qu'elle encode
 ## Appelée par
 
 - [[parcours/data-analyst/index|Data Analyst]]
+- [[parcours/architecte-ia/index|Architecte IA]]
 
 Voisines : [[notions/apprentissage-supervise]], [[notions/regression-logistique]], [[notions/evaluation-llm]].

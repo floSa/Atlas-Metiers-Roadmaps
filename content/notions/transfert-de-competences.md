@@ -3,7 +3,7 @@ title: Transfert de compétences
 tags: [notion, transfert, sortie-de-mission, autonomie, maintenance]
 date: 2026-09-16
 statut: actif
-appelee-par: [forward-deployed-engineer]
+appelee-par: [forward-deployed-engineer, architecte-ia]
 ---
 
 Organisation de la reprise d'un système par ceux qui l'exploiteront, de manière à ce qu'il reste modifiable, corrigeable et compréhensible après le départ de celui qui l'a construit.
@@ -47,5 +47,6 @@ C'est le cœur de la sortie de mission, et l'angle est temporel : le transfert n
 ## Appelée par
 
 - [[parcours/forward-deployed-engineer/index|Forward Deployed Engineer]]
+- [[parcours/architecte-ia/index|Architecte IA]]
 
 Voisines : [[notions/redaction-technique]], [[notions/conduite-du-changement]], [[notions/integration-continue]], [[notions/evaluation-llm]].

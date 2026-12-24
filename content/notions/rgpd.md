@@ -3,7 +3,7 @@ title: RGPD
 tags: [notion, rgpd, conformite, donnees-personnelles, droit]
 date: 2026-09-16
 statut: actif
-appelee-par: [forward-deployed-engineer, ai-red-teaming, ai-product-builder, data-analyst, bi-analyst]
+appelee-par: [forward-deployed-engineer, ai-red-teaming, ai-product-builder, data-analyst, bi-analyst, architecte-ia]
 ---
 
 Le règlement général sur la protection des données encadre tout traitement de données se rapportant à une personne physique identifiée ou identifiable, et impose que chaque traitement ait une finalité déclarée, une base légale, une durée de conservation et un responsable nommé.
@@ -64,5 +64,6 @@ La gouvernance et le RGPD se rejoignent sur un même objet : savoir d'où vient 
 - [[parcours/ai-product-builder/index|AI Product Builder]]
 - [[parcours/data-analyst/index|Data Analyst]]
 - [[parcours/bi-analyst/index|BI Analyst]]
+- [[parcours/architecte-ia/index|Architecte IA]]
 
 Voisines : [[notions/donnees-sensibles]], [[notions/gouvernance-ia]], [[notions/controle-d-acces]], [[notions/lignage-des-donnees]].

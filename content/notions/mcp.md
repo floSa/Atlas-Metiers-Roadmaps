@@ -3,7 +3,7 @@ title: MCP — Model Context Protocol
 tags: [notion, mcp, protocole, agents, outils]
 date: 2026-09-16
 statut: actif
-appelee-par: [forward-deployed-engineer, ai-product-builder, ai-red-teaming]
+appelee-par: [forward-deployed-engineer, ai-product-builder, ai-red-teaming, architecte-ia]
 ---
 
 Protocole ouvert qui normalise la façon dont une application à base de modèle découvre et invoque des capacités extérieures — outils, ressources, invites — exposées par des serveurs indépendants.
@@ -57,5 +57,6 @@ La couche de connexion aux outils concentre une part croissante des incidents r�
 - [[parcours/forward-deployed-engineer/index|Forward Deployed Engineer]]
 - [[parcours/ai-product-builder/index|AI Product Builder]]
 - [[parcours/ai-red-teaming/index|AI Red Teaming]]
+- [[parcours/architecte-ia/index|Architecte IA]]
 
 Voisines : [[notions/agents-llm]], [[notions/conception-d-api]], [[notions/controle-d-acces]], [[notions/chaine-d-approvisionnement-logicielle]].

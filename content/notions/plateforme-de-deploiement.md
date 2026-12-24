@@ -3,7 +3,7 @@ title: Plateforme de déploiement
 tags: [notion, deploiement, hebergement, plateforme, infrastructure]
 date: 2026-09-16
 statut: actif
-appelee-par: [ai-product-builder, forward-deployed-engineer]
+appelee-par: [ai-product-builder, forward-deployed-engineer, architecte-ia]
 ---
 
 Ce sur quoi une application tourne une fois livrée, caractérisé moins par la marque que par le **niveau de prise en charge** qu'on achète : plus la plateforme en fait, moins on configure et moins on contrôle.
@@ -50,5 +50,6 @@ Le choix n'existe généralement pas : la plateforme est celle du client, souven
 
 - [[parcours/ai-product-builder/index|AI Product Builder]]
 - [[parcours/forward-deployed-engineer/index|Forward Deployed Engineer]]
+- [[parcours/architecte-ia/index|Architecte IA]]
 
 Voisines : [[notions/conteneurisation]], [[notions/integration-continue]], [[notions/cout-et-latence-inference]], [[notions/controle-d-acces]].

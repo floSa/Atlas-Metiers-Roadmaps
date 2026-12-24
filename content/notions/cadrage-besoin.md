@@ -3,7 +3,7 @@ title: Cadrage du besoin
 tags: [notion, cadrage, besoin, specification, conseil]
 date: 2026-09-16
 statut: actif
-appelee-par: [forward-deployed-engineer, ai-product-builder, data-analyst, bi-analyst]
+appelee-par: [forward-deployed-engineer, ai-product-builder, data-analyst, bi-analyst, architecte-ia]
 ---
 
 Travail de transformation d'une demande formulée en langage courant en un énoncé vérifiable : ce qui doit être produit, pour qui, à partir de quoi, et à quel seuil on considère que c'est réussi.
@@ -59,5 +59,6 @@ La spécification porte sur une **définition de mesure**, pas sur une fonctionn
 - [[parcours/ai-product-builder/index|AI Product Builder]]
 - [[parcours/data-analyst/index|Data Analyst]]
 - [[parcours/bi-analyst/index|BI Analyst]]
+- [[parcours/architecte-ia/index|Architecte IA]]
 
 Voisines : [[notions/gestion-parties-prenantes]], [[notions/reingenierie-de-processus]], [[notions/roi-des-projets-ia]], [[notions/redaction-technique]].
