@@ -400,7 +400,19 @@ footer {
   opacity: 1;
 }
 
-.explorer li > a.active {
+.explorer .explorer-content li > a.active {
   color: var(--secondary);
   font-weight: 600;
+}
+
+/* La couleur du titre d'encadre (orange, vert) est trop pale sur son fond : elle
+ * reste sur l'icone et le bord, le texte passe en couleur de lecture. */
+.callout > .callout-title > .callout-title-inner > p {
+  color: var(--dark);
+}
+
+/* Mermaid pose une etiquette vide par fleche sans texte ; elle s'affichait comme deux
+ * petits traits dans le coin du schema. */
+.mermaid .edgeLabel:empty {
+  display: none;
 }
