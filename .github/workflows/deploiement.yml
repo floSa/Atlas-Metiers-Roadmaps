@@ -1,8 +1,5 @@
 # Construit l'atlas et le publie sur GitHub Pages.
 #
-# Le depot n'a pas encore de remote : la marche a suivre pour brancher ce
-# workflow est dans quartz/README.md, section << Brancher le depot distant >>.
-#
 # Quartz n'est pas versionne ici. quartz/build.sh le clone au commit epingle dans
 # quartz/VERSION, y applique les correctifs de quartz/correctifs/ et la
 # configuration de quartz/, puis construit content/. La construction est donc la
@@ -64,6 +61,11 @@ jobs:
         run: |
           test -f public/index.html || { echo "public/index.html absent"; exit 1; }
           echo "$(find public -name '*.html' | wc -l) pages produites"
+
+      - name: Verifier les liens internes sous l'adresse publiee
+        env:
+          QUARTZ_BASE_URL: ${{ steps.pages.outputs.base_url }}
+        run: python3 tools/verifier_site.py public
 
       - name: Deposer l'artefact
         uses: actions/upload-pages-artifact@v3
