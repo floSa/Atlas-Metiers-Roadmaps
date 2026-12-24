@@ -1,87 +1,103 @@
 # Atlas Métiers Roadmaps
 
-Un site de parcours d'apprentissage, en français, pour treize métiers de l'intelligence
-artificielle et de la donnée. Pour chaque métier : une roadmap cliquable, ce qu'il faut
-savoir faire et **à quel niveau on l'attend chez un profil confirmé**, et des ressources
-de formation gratuites et vérifiées.
+**Un site de parcours d'apprentissage, en français, pour quatorze métiers de l'IA et de la donnée : <https://flosa.github.io/Atlas-Metiers-Roadmaps/>**
 
-## Comment c'est organisé
+![Quartz](https://img.shields.io/badge/quartz-4.5.2-284b63)
+![Node](https://img.shields.io/badge/node-22-339933)
+![Licence](https://img.shields.io/badge/licence-MIT-green)
 
-Un arbre. À chaque étage, une carte cliquable de ce qu'il y a à apprendre ; on descend
-d'un cran, on remonte par le fil d'Ariane ou par la barre de navigation en bas de page.
+Pour chaque métier : une roadmap cliquable, ce qu'il faut savoir faire et **à quel niveau on l'attend chez un profil confirmé**, et des ressources choisies. La plupart sont gratuites ; celles qui demandent un abonnement sont signalées quand on l'a constaté.
 
-```
-Accueil          les treize métiers
+## Architecture
+
+```text
+Accueil          les quatorze métiers
  └── Métier      la roadmap du métier
       └── Domaine        la carte des sous-domaines
            └── Sous-domaine   la carte des notions
                 └── Notion    la feuille : explication et ressources
 ```
 
-Une règle gouverne le tout : **une case dans un schéma mène toujours quelque part**. Si
-un sujet n'a pas de page, il n'a pas de case.
+Une branche peut être moins profonde. Deux règles :
 
-Une seconde règle évite la redite : **une notion transverse est expliquée une seule
-fois**. Le RAG, l'évaluation, SQL, les garde-fous ont chacun un fichier sous `notions/`
-et un seul. Un parcours métier y renvoie et ajoute ce que la notion signifie pour lui.
+- **Une case cliquable mène toujours à une page.** Un sujet sans page reste dans le texte. Les schémas qui expliquent un mécanisme n'ont pas de cases cliquables.
+- **Une notion commune est expliquée une seule fois**, sous `content/notions/`. Un métier y renvoie et ajoute ce qu'elle signifie pour lui.
 
-## Le contenu
+Le contenu au 24 décembre 2026 :
 
 | | |
 |---|---|
-| Métiers | 13 |
-| Pages | 364 |
-| Notions transverses | 65 |
-| Niveaux de séniorité | 241 feuilles graduées |
+| Métiers | **14** |
+| Pages | **374** |
+| Notions communes | **65** |
+| Feuilles de parcours avec un niveau attendu | **251** |
 
-Les treize métiers : Forward Deployed Engineer, Data Scientist, Data Engineer,
-AI Engineer, Data Analyst, BI Analyst, MLOps, Machine Learning, AI Agents,
-AI Product Builder, AI Red Teaming, Prompt Engineering, Computer Science.
+Les métiers : Architecte IA, Forward Deployed Engineer, Data Scientist, Data Engineer, AI Engineer, Data Analyst, BI Analyst, MLOps, Machine Learning, AI Agents, AI Product Builder, AI Red Teaming, Prompt Engineering, Computer Science.
 
-L'échelle de séniorité a quatre niveaux — **notion** (reconnaître le sujet, savoir qui
-appeler), **usage** (s'en servir sur un chemin balisé), **autonomie** (concevoir,
-déboguer sous pression, arbitrer), **référence** (faire autorité dans la salle).
+Quatre niveaux : **notion** (reconnaître le sujet, savoir qui appeler), **usage** (s'en servir sur un chemin balisé), **autonomie** (concevoir, déboguer sous pression, arbitrer), **référence** (faire autorité dans la salle).
 
-## Faire tourner le site en local
+## Documentation
 
-```sh
-bash quartz/build.sh      # clone Quartz au commit épinglé, applique la config, construit
-python3 tools/servir.py   # sert public/ sur http://localhost:8080
-```
-
-`tools/servir.py` résout les adresses sans extension comme le fait GitHub Pages.
-`python -m http.server` ne le fait pas et renvoie 404 sur toutes les pages.
-
-## Rafraîchir depuis roadmap.sh
-
-Le corpus part des roadmaps de [roadmap.sh](https://roadmap.sh), mais ce n'en est pas une
-traduction : chaque notion est expliquée, située dans le métier, et assortie de l'erreur
-qu'on voit en vrai.
-
-```sh
-python3 tools/roadmap_extract.py --sync --all-known   # recapture l'amont
-python3 tools/roadmap_diff.py                          # mesure l'écart avec le corpus
-python3 tools/verifier_liens.py                        # teste les liens des ressources
-```
-
-Les captures sont horodatées dans `data/raw/`, donc l'extraction est rejouable et les
-écarts se mesurent d'une veille à l'autre.
-
-## Organisation du dépôt
-
-| Chemin | Contenu |
+| Document | Contenu |
 |---|---|
-| `content/` | le corpus — la source unique, éditable dans Obsidian |
-| `quartz/` | configuration, correctifs et composants du générateur de site |
-| `tools/` | extraction, diff, vérification des liens, serveur local |
-| `data/` | captures horodatées de roadmap.sh et rapports |
-| `prompts/` | le gabarit de rédaction et les consignes de chaque chantier |
+| [PROJET.md](PROJET.md) | les choix du projet et ce qui reste à faire |
+| [quartz/README.md](quartz/README.md) | la construction du site, les correctifs, la publication |
+| [prompts/_gabarit-metier.md](prompts/_gabarit-metier.md) | la forme d'une page : à lire avant d'écrire |
+| [content/ressources/sources.md](content/ressources/sources.md) | d'où viennent les ressources, et comment on les vérifie |
 
-Le cadrage du projet est dans [PROJET.md](PROJET.md), le gabarit d'une fiche métier dans
-[prompts/_gabarit-metier.md](prompts/_gabarit-metier.md).
+## Démarrage
 
-## Licence
+Il faut git, Node 22 ou plus et Python 3.
 
-Le dépôt est sous [licence MIT](LICENSE). Les ressources citées restent la propriété de
-leurs auteurs, et le générateur [Quartz](https://github.com/jackyzha0/quartz) est
-lui aussi sous MIT.
+```sh
+bash quartz/build.sh      # construit le site dans public/
+python3 tools/servir.py   # l'ouvre sur http://localhost:8080
+```
+
+`python -m http.server` ne convient pas : il ne connaît pas les adresses sans extension et répond 404.
+
+Pour changer une page : modifier son Markdown dans `content/`, puis relancer la construction. `public/` n'est jamais modifié à la main.
+
+## Contrôles
+
+```sh
+python3 tools/verifier_site.py                       # liens internes du site construit
+python3 tools/verifier_liens.py --corpus             # liens externes des pages
+```
+
+Le premier tourne aussi avant chaque publication et la bloque au moindre lien mort. Le second se lance à la main : il dépend du réseau, et certains sites refusent les robots.
+
+## Suivre roadmap.sh
+
+Treize des quatorze parcours partent de [roadmap.sh](https://roadmap.sh) ; ce ne sont pas des traductions. Architecte IA n'y existe pas : il part d'offres d'emploi et de référentiels, cités dans ses pages.
+
+```sh
+python3 tools/roadmap_extract.py --sync --all-known   # capture datée dans data/raw/
+python3 tools/roadmap_diff.py                          # écart avec les pages
+```
+
+## Limites connues
+
+- Les offres et les prix changent vite : chaque page porte sa date.
+- Aucun contrôle automatique ne dit si un lien vivant parle encore du même sujet.
+- Sur téléphone, un grand schéma se lit en le faisant défiler.
+
+## Structure du projet
+
+```text
+content/    les pages, source unique, modifiables dans Obsidian
+quartz/     configuration, thème et correctifs du générateur de site
+tools/      extraction, écarts, contrôle des liens, serveur local
+data/       captures datées de roadmap.sh et rapports
+prompts/    gabarit de rédaction et consignes des premiers chantiers
+```
+
+## Licences
+
+| Composant | Rôle | Licence |
+|---|---|---|
+| Ce dépôt | pages et outils | [MIT](LICENSE) |
+| [Quartz](https://github.com/jackyzha0/quartz) | générateur du site | MIT |
+| Captures de roadmap.sh (`data/`) | matière de départ | celle de leurs auteurs |
+
+Les ressources citées restent la propriété de leurs auteurs.

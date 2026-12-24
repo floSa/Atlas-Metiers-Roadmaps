@@ -1,5 +1,9 @@
 # Socle commun à tous les chantiers
 
+> **Consignes d'origine, septembre 2026.** Le « contrat de format » plus bas a été remplacé
+> par [`_gabarit-metier.md`](_gabarit-metier.md), qui fait foi ; `content/roadmaps/`
+> n'existe plus. Le reste vaut toujours.
+
 > À lire en entier avant de commencer. Chaque prompt de chantier s'appuie dessus et ne
 > répète pas ce qui est ici.
 
@@ -11,8 +15,6 @@ inspiré de roadmap.sh, mais ce n'est pas une traduction — chaque note expliqu
 notions, dit ce que la source ne dit pas, et renvoie vers des ressources vérifiées.
 
 Le cadrage complet est dans `PROJET.md`. Le lire avant toute chose.
-
-Dépôt : `/home/florianhorellou/Projets/Roadmaps`
 
 ## Le socle déjà construit — ne pas le refaire
 

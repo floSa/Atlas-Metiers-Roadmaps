@@ -16,7 +16,7 @@ script qui assemble le tout.
 ```
 
 La première exécution clone Quartz et installe ses dépendances : comptez deux à trois
-minutes. Les suivantes prennent moins d'une seconde.
+minutes. Les suivantes, une dizaine de secondes.
 
 Il faut Node 22 ou plus, et git.
 
@@ -29,13 +29,13 @@ contenu. Ici c'est l'inverse : le dépôt est un dépôt de contenu, et Quartz e
 qu'on va chercher.
 
 `build.sh` clone Quartz au commit épinglé dans [`VERSION`](VERSION), y applique les
-correctifs de `correctifs/`, y recopie `quartz.config.ts`, `quartz.layout.ts` et
-`styles/custom.scss`, puis construit `content/` par-dessus. Le clone vit dans
+correctifs de `correctifs/`, y recopie `quartz.config.ts`, `quartz.layout.ts`,
+`styles/custom.scss` et `composants/`, puis construit `content/` par-dessus. Le clone vit dans
 `quartz/.build/`, qui n'est pas versionné.
 
 Ce que ça coûte : la construction a besoin du réseau pour son premier clone.
 Ce que ça rapporte : le dépôt garde 289 fichiers amont hors de ses diffs, la
-configuration du site tient en trois fichiers lisibles, et monter de version de Quartz
+configuration du site tient en quelques fichiers lisibles, et monter de version de Quartz
 est un changement d'une ligne, visible en revue.
 
 ---
@@ -49,6 +49,7 @@ est un changement d'une ligne, visible en revue.
 | `quartz.config.ts` | greffons, thème, URL publique, résolution des liens |
 | `quartz.layout.ts` | disposition des pages — rétroliens et graphe partout |
 | `styles/custom.scss` | liens orphelins, cadres de carte, lisibilité |
+| `composants/` | la navigation précédent / niveau supérieur / suivant, en bas de page |
 | `correctifs/` | les rustines appliquées à Quartz, une par fichier |
 | `essai-carte-cliquable/` | l'essai qui a tranché la carte cliquable — [le verdict](essai-carte-cliquable/VERDICT.md) |
 
@@ -56,7 +57,7 @@ est un changement d'une ligne, visible en revue.
 
 ## Les correctifs
 
-Deux rustines sur des fichiers internes de Quartz. Elles s'appliquent avec `git apply`,
+Cinq rustines sur des fichiers internes de Quartz. Elles s'appliquent avec `git apply`,
 donc **elles échouent bruyamment** si l'amont a bougé : mieux vaut une construction qui
 s'arrête qu'un correctif silencieusement perdu.
 
@@ -68,41 +69,44 @@ un corpus français, « cout » ne trouve pas « coût », et « évaluation » 
 préfixe cale sur l'apostrophe.
 
 Le correctif replie les diacritiques et coupe sur l'apostrophe et la ponctuation, des
-deux côtés — documents et requête. Mesuré sur les huit notes :
-
-| Requête | Sans le correctif | Avec |
-|---|---|---|
-| `coût` | 8 notes | 8 |
-| `cout` | 1 | 8 |
-| `donnees` | 1 | 8 |
-| `deploiement` | 1 | 8 |
+deux côtés — documents et requête. Ainsi « cout », « donnees » ou « deploiement » trouvent
+les pages accentuées.
 
 ### `liens-orphelins-forme-courte.patch`
 
-`disableBrokenWikilinks` compare le slug de la cible à la racine du vault. Il ignore donc
-la stratégie `shortest` de `CrawlLinks`, sous laquelle `[[05 - Roadmap — AI Engineer]]`
-désigne bien `content/roadmaps/05 - Roadmap — AI Engineer`. Sans correctif, tout wikilink
-écrit sous sa forme courte — c'est-à-dire tout le maillage des notes existantes — était
-grisé comme un lien mort.
+`disableBrokenWikilinks` ignore la stratégie `shortest` de `CrawlLinks` et grise à tort
+les liens écrits sous leur forme courte. Le correctif reprend le critère de
+`transformLink` : le dernier segment du slug, s'il est unique. Il donne aussi un nom au
+bouton « Agrandir le schéma », pour les lecteurs d'écran.
 
-Le correctif reprend le critère de `transformLink` : le dernier segment du slug, s'il est
-unique.
+### Les trois autres
+
+| Correctif | Ce qu'il corrige |
+|---|---|
+| `explorateur-sans-defilement.patch` | la page s'ouvrait déjà défilée, titre hors de l'écran |
+| `schemas-taille-naturelle.patch` | sur téléphone, les schémas étaient réduits jusqu'à être illisibles ; ils défilent |
+| `cases-nommees.patch` | cases à cocher et menu sans nom pour les lecteurs d'écran |
+
+`build.sh` repart d'un clone propre dès que les correctifs changent.
 
 ---
 
-## Les liens orphelins, et pourquoi ils se voient
+## Les liens
 
-Le corpus s'écrit par chantiers parallèles : un parcours métier pose `[[notions/rag]]`
-avant que la notion existe. C'est un signal de travail, pas une erreur.
+Le site est publié sous `/<depot>/`. Quartz convertit les liens du texte, pas les `click`
+des schémas Mermaid : le greffon `LiensDesSchemas`, dans `quartz.config.ts`, ajoute ce
+sous-chemin. Sans lui, chaque case mène à une page introuvable une fois en ligne, alors
+que tout marche en local.
 
-`disableBrokenWikilinks` rend ces liens inertes plutôt que de les laisser partir en 404,
-et `custom.scss` les marque — gris, souligné en pointillé, suivi d'un `◦`. Un lien
-orphelin doit se voir sans être cliqué.
+Pour contrôler un site construit comme en production :
 
-À ce jour le site compte **38 cibles orphelines distinctes**, dont 33 viennent des huit
-notes historiques et pointent vers des notes d'un coffre Obsidian plus large qui n'ont
-jamais été versées ici. Ce n'est pas un défaut du site : c'est un arbitrage à rendre —
-les importer, ou les laisser en liens morts assumés.
+```sh
+QUARTZ_BASE_URL=https://flosa.github.io/Atlas-Metiers-Roadmaps bash quartz/build.sh
+python3 tools/verifier_site.py public --base /Atlas-Metiers-Roadmaps
+```
+
+Un wikilink dont la page n'existe pas encore est rendu inerte, gris et suivi d'un `◦`.
+Au 24 décembre 2026, il n'y en a aucun.
 
 ---
 
@@ -116,39 +120,18 @@ les importer, ou les laisser en liens morts assumés.
    tient à deux détails d'implémentation amont qui peuvent bouger : le résolveur de liens
    de Quartz passe-t-il toujours dans le HTML brut d'un `<svg>`, et Mermaid est-il
    toujours chargé depuis un CDN au moment de l'affichage.
-4. Vérifier le rendu des huit notes : elles utilisent intensivement Mermaid et les
-   encadrés Obsidian.
+4. Contrôler les liens (ci-dessus), puis ouvrir une roadmap sur ordinateur et sur
+   téléphone et cliquer une case.
 
 ---
 
-## Brancher le dépôt distant
+## Publier
 
-Le workflow [`.github/workflows/deploiement.yml`](../.github/workflows/deploiement.yml)
-est prêt et n'attend qu'un dépôt. Le dépôt distant n'est pas créé ici : c'est une action
-publique, elle revient au pilote.
-
-1. **Créer le dépôt public** sur GitHub, sans README ni `.gitignore` — le dépôt local en
-   a déjà.
-
-2. **Le brancher et pousser.**
-
-   ```sh
-   git remote add origin git@github.com:<compte>/<depot>.git
-   git push -u origin main
-   ```
-
-3. **Activer Pages** : *Settings → Pages → Build and deployment → Source* →
-   **GitHub Actions**. Pas « Deploy from a branch » : le workflow dépose un artefact, il
-   ne pousse rien sur une branche `gh-pages`.
-
-4. **Laisser tourner.** Le premier `push` sur `main` déclenche la construction.
-   `actions/configure-pages` renvoie l'URL réelle du site, y compris le sous-chemin
-   `/<depot>/` d'un site de projet, et `quartz.config.ts` la lit dans `QUARTZ_BASE_URL`.
-   Il n'y a donc **rien à écrire en dur** : le même dépôt se publie sous n'importe quel
-   compte.
-
-5. **Vérifier.** L'onglet *Actions* doit afficher « Construire et publier l'atlas » en
-   vert, et l'étape *Verifier que le site n'est pas vide* le nombre de pages produites.
+Un `push` sur `main` lance
+[`.github/workflows/deploiement.yml`](../.github/workflows/deploiement.yml) :
+construction, contrôle des liens internes, puis mise en ligne sur GitHub Pages. Un seul
+lien interne mort arrête la publication. L'adresse du site vient de GitHub
+(`QUARTZ_BASE_URL`) : rien n'est écrit en dur.
 
 > [!note] Si le site doit vivre sous un domaine propre
 > Ajouter `content/CNAME` contenant le domaine, et le déclarer dans *Settings → Pages*.
