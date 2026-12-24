@@ -25,7 +25,7 @@ Cinq offres ne font pas une statistique. Elles se recoupent pourtant : comparer 
 
 - **SFIA 9**, le référentiel international des compétences numériques, définit l'[architecture de solution](https://sfia-online.org/en/sfia-9/skills/solution-architecture) comme le fait de développer et de communiquer une architecture « to deliver agreed business outcomes » : le résultat métier convenu, pas la technique.
 - **Microsoft** écrit que le [registre des décisions](https://learn.microsoft.com/en-us/azure/well-architected/architect-role/architecture-decision-record) est « one of the most important deliverables of a solution architect ».
-- **Le Cigref** n'est pas d'un grand secours : sa nomenclature des métiers 2025 a ajouté le DevOps et l'UX designer, [selon la presse](https://www.lemondeinformatique.fr/actualites/lire-le-chief-digital-officer-disparait-du-referentiel-rh-du-cigref-98307.html), pas d'architecte IA. Le titre n'a pas de définition officielle : lire l'offre, pas l'intitulé.
+- **Le Cigref** n'est pas d'un grand secours : sa nomenclature des métiers 2025 a ajouté le DevOps et l'UX designer, [selon la presse](https://www.lemondeinformatique.fr/applications-developpement/2025-10-27-le-chief-digital-officer-disparait-du-referentiel-rh-du-cigref), pas d'architecte IA. Le titre n'a pas de définition officielle : lire l'offre, pas l'intitulé.
 
 ## Ce que l'architecte décide
 
